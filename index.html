@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Bari Web: websites for businesses in the Bari region</title>
+    <meta name="description" content="Fast, mobile-first websites in Somali and English for businesses in Bosaso, Qardho and nearby cities." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+    <script>
+      // Follow the system light/dark setting before first paint, and keep following it.
+      (function () {
+        var mq = window.matchMedia("(prefers-color-scheme: dark)");
+        var apply = function () { document.documentElement.classList.toggle("dark", mq.matches); };
+        apply();
+        if (mq.addEventListener) mq.addEventListener("change", apply);
+        try { var l = localStorage.getItem("bari-lang"); if (l === "so" || l === "en") document.documentElement.lang = l; } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

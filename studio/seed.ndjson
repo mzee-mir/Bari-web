@@ -1,0 +1,18 @@
+{"_id":"siteSettings","_type":"siteSettings"}
+{"_id":"aboutPage","_type":"aboutPage"}
+{"_id":"package-starter","_type":"websitePackage","key":"starter","recommended":false}
+{"_id":"package-business","_type":"websitePackage","key":"business","recommended":true}
+{"_id":"package-premium","_type":"websitePackage","key":"premium","recommended":false}
+{"_id":"care-basic","_type":"carePlan","key":"basic","mostChosen":false}
+{"_id":"care-standard","_type":"carePlan","key":"standard","mostChosen":true}
+{"_id":"care-premium","_type":"carePlan","key":"premium","mostChosen":false}
+{"_id":"extra-1","_type":"extra","order":1}
+{"_id":"extra-2","_type":"extra","order":2}
+{"_id":"extra-3","_type":"extra","order":3}
+{"_id":"extra-4","_type":"extra","order":4}
+{"_id":"faq-1","_type":"faq","order":1,"question":{"_type":"localizedString","en":"I already have Facebook. Why do I need a website?"},"answer":{"_type":"localizedText","en":"Facebook does not put you on Google or Google Maps, and many diaspora customers, NGOs and foreign partners look for a website before they book, sign or send money."}}
+{"_id":"faq-2","_type":"faq","order":2,"question":{"_type":"localizedString","en":"Can customers pay online?"},"answer":{"_type":"localizedText","en":"Card gateways like Stripe do not work in Somalia, so orders go through WhatsApp and mobile money."}}
+{"_id":"faq-3","_type":"faq","order":3,"question":{"_type":"localizedString","en":"Can my staff change prices and products?"},"answer":{"_type":"localizedText","en":"Yes. On Business and Premium, your team signs in to a dashboard and updates products, branches and news themselves."}}
+{"_id":"faq-4","_type":"faq","order":4,"question":{"_type":"localizedString","en":"Who owns the website?"},"answer":{"_type":"localizedText","en":"You own your content and domain from day one. If you cancel with 30 days’ notice, we hand over your content."}}
+{"_id":"faq-5","_type":"faq","order":5,"question":{"_type":"localizedString","en":"How long does it take?"},"answer":{"_type":"localizedText","en":"Starter: hours. Business: 1–3 days. Premium: 1–3 weeks. Collecting your photos and text usually takes the longest."}}
+{"_id":"faq-6","_type":"faq","order":6,"question":{"_type":"localizedString","en":"We already have a website. Can you redo it?"},"answer":{"_type":"localizedText","en":"Yes. We can keep your existing domain and point it to your new site."}}

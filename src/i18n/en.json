@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "title": "Bari Web: websites for businesses in the Bari region",
+    "description": "Fast, mobile-first websites in Somali and English for businesses in Bosaso, Qardho and nearby cities."
+  },
+  "nav": {
+    "home": "Home",
+    "packages": "Packages",
+    "howItWorks": "How it works",
+    "templates": "Templates",
+    "about": "About",
+    "contact": "Contact",
+    "getStarted": "Get started",
+    "menu": "Menu",
+    "mainNav": "Main",
+    "language": "Language",
+    "english": "English",
+    "somali": "Somali"
+  },
+  "common": {
+    "whatsapp": "WhatsApp",
+    "chatOnWhatsapp": "Chat on WhatsApp",
+    "talkOnWhatsapp": "Talk to us on WhatsApp",
+    "seePackages": "See packages",
+    "sampleDesign": "Sample design",
+    "readyIn": "Ready in:",
+    "oneTime": "one time, 50% up front",
+    "perMonth": "/ month",
+    "recommended": "Recommended",
+    "mostChosen": "Most chosen",
+    "choose": "Choose {name}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Websites for businesses in the Bari region",
+      "titleA": "Get found on Google.",
+      "titleB": "Take orders on WhatsApp.",
+      "lede": "Fast, mobile-first websites in Somali and English for shops, hotels, clinics, schools and traders. One setup fee to build it, then a care plan that keeps it online, safe and up to date.",
+      "cities": [
+        "Bosaso",
+        "Qardho",
+        "and nearby cities",
+        "· in-person support"
+      ],
+      "samplesLabel": "Sample websites",
+      "sets": {
+        "clinic": {
+          "name": "Clinic",
+          "label": "Sample clinic website shown on a desktop monitor, a laptop and a phone"
+        },
+        "trading": {
+          "name": "Trading",
+          "label": "Sample trading company website shown on a desktop monitor, a tablet and a phone"
+        },
+        "hotel": {
+          "name": "Hotel",
+          "label": "Sample hotel website shown on a laptop, a tablet and a phone"
+        }
+      }
+    },
+    "adds": {
+      "eyebrow": "You already have Facebook and WhatsApp",
+      "title": "Here is what a website adds",
+      "google": {
+        "title": "Found on Google and Maps",
+        "text": "Show up when someone searches “hotel Bosaso” or “clinic Qardho”.",
+        "query": "hotel Bosaso",
+        "suggestions": [
+          "hotel Bosaso",
+          "hotel Bosaso near the port",
+          "clinic Qardho"
+        ],
+        "pinTitle": "Your business",
+        "pinOpen": "Open now"
+      },
+      "trust": {
+        "title": "Trust from far away",
+        "text": "Diaspora customers, NGOs, UN agencies and foreign partners check for a website before they book, sign or send money.",
+        "who": [
+          "Diaspora customers",
+          "NGOs",
+          "UN agencies",
+          "Foreign partners"
+        ]
+      },
+      "tenders": {
+        "title": "Credible tenders",
+        "textA": "A website and a professional email like",
+        "textB": "make bids look serious.",
+        "ownDomain": "Your own domain"
+      },
+      "languages": {
+        "title": "Two languages",
+        "text": "Somali and English on one site, so local and international visitors both feel at home.",
+        "switchLabel": "Show this card in"
+      }
+    },
+    "trades": {
+      "eyebrow": "Who we build for",
+      "title": "A website shaped for your trade",
+      "lede": "A hotel needs rooms and prices. A clinic needs doctors and opening hours. Each site is built from the sections that business actually uses.",
+      "railLabel": "Who we build for",
+      "includes": "What the site includes",
+      "items": {
+        "trading": {
+          "short": "Trading",
+          "eyebrow": "Trading companies and importers",
+          "title": "Look as big online as you are in the market",
+          "why": "Foreign suppliers, partners and wholesale buyers check your website before they deal with you.",
+          "chips": [
+            "Departments",
+            "Products with filters",
+            "Order on WhatsApp",
+            "Every branch",
+            "Partners"
+          ],
+          "link": "See the trading template →",
+          "alt": "Sample website for a trading company with departments, facilities and products"
+        },
+        "hotel": {
+          "short": "Hotels",
+          "eyebrow": "Hotels and guesthouses",
+          "title": "Get booked before guests land",
+          "why": "Visitors and NGO staff book ahead, often from abroad, and want to see the rooms first.",
+          "chips": [
+            "Rooms",
+            "Prices per night",
+            "Facilities",
+            "Booking on WhatsApp",
+            "Map"
+          ],
+          "link": "See the hotel template →",
+          "alt": "Sample website for a hotel with rooms and amenities"
+        },
+        "clinic": {
+          "short": "Clinics",
+          "eyebrow": "Hospitals, clinics and pharmacies",
+          "title": "Earn a patient’s trust before they walk in",
+          "why": "Families want to know your services, your doctors and when you are open.",
+          "chips": [
+            "Doctors",
+            "Services",
+            "Opening hours",
+            "Appointments"
+          ],
+          "link": "See the clinic template →",
+          "alt": "Sample website for a clinic with departments and patient services"
+        },
+        "construction": {
+          "short": "Construction",
+          "eyebrow": "Construction and supply companies",
+          "title": "Make your tender bids look credible",
+          "why": "NGO and government tenders expect a real company website and a professional email address.",
+          "chips": [
+            "Projects",
+            "Partners",
+            "Materials",
+            "Enquiry form",
+            "info@ email"
+          ],
+          "link": "Ask about a construction site →",
+          "alt": "Sample website for a construction and supply company"
+        },
+        "restaurant": {
+          "short": "Restaurants",
+          "eyebrow": "Restaurants, real estate and car rental",
+          "title": "Be the answer when someone nearby searches",
+          "why": "Local customers search on their phones. Show them your menu or listings and let them message you in one tap.",
+          "chips": [
+            "Menu or listings",
+            "Prices",
+            "Order on WhatsApp",
+            "Map",
+            "Opening hours"
+          ],
+          "link": "Ask about your business →",
+          "alt": "Sample website for a restaurant with dishes and dining options"
+        }
+      },
+      "alsoEyebrow": "We also build for",
+      "also": [
+        {
+          "title": "Schools and training centres",
+          "text": "Courses, fees, staff and admissions, with credibility for parents."
+        },
+        {
+          "title": "Port, shipping and logistics",
+          "text": "For international clients working around Bosaso port."
+        },
+        {
+          "title": "Exporters",
+          "text": "Livestock, frankincense and fish, presented to buyers abroad."
+        }
+      ]
+    },
+    "local": {
+      "eyebrow": "Why a local studio",
+      "title": "Built for how business works here",
+      "lede": "Global website builders are not made for Somali businesses. We are.",
+      "items": [
+        {
+          "title": "Somali and English",
+          "text": "Every text on your site in both languages."
+        },
+        {
+          "title": "WhatsApp-first ordering",
+          "text": "An “Order on WhatsApp” button instead of card checkouts."
+        },
+        {
+          "title": "Local payment",
+          "text": "Pay us by EVC Plus, Golis Sahal or bank transfer."
+        },
+        {
+          "title": "We come to you",
+          "text": "Meetings, training and support in person in Bosaso and nearby cities."
+        },
+        {
+          "title": "Fast on slow data",
+          "text": "Light pages that load quickly on phones with expensive mobile data."
+        }
+      ]
+    },
+    "packages": {
+      "eyebrow": "Packages",
+      "title": "Three ways to start",
+      "compare": "Compare packages and care plans"
+    },
+    "project": {
+      "eyebrow": "Our first project",
+      "title": "A redesign for an established Bosaso trading company",
+      "lede": "Ten pages: departments, products with “Order on WhatsApp” buttons, partners, news, and every office on one contact page, with a dashboard so their staff can update it themselves.",
+      "addsTitle": "What the new site adds",
+      "adds": [
+        "Contact details for every office, at home and abroad",
+        "Product cards with filters and an “Order on WhatsApp” button",
+        "News in Somali and English for foreign partners",
+        "A dashboard so staff update products and branches themselves"
+      ],
+      "note": "Shown here as a draft case study. Wording to be agreed with the client."
+    },
+    "cta": {
+      "quote": "One fee to build it. A yearly care plan: pay for 10 months, get 12.",
+      "button": "Book a free demo on your phone"
+    }
+  },
+  "packages": {
+    "list": {
+      "starter": {
+        "name": "Starter",
+        "desc": "A simple, quick web presence.",
+        "time": "Hours",
+        "items": [
+          "1–3 pages from a template",
+          "Your logo, colors and fonts",
+          "WhatsApp and call buttons",
+          "Map to your shop",
+          "Free subdomain"
+        ]
+      },
+      "business": {
+        "name": "Business",
+        "desc": "A full site your staff can update.",
+        "time": "1–3 days",
+        "items": [
+          "5–8 pages, sections chosen for you",
+          "Somali and English",
+          "Dashboard for your staff",
+          "Contact form",
+          "Google Business Profile",
+          "Your own domain"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "desc": "A one-of-a-kind design.",
+        "time": "1–3 weeks",
+        "items": [
+          "Custom sections or a fully unique design",
+          "Product catalogue with filters",
+          "Your choice of motion style",
+          "Your own domain"
+        ]
+      }
+    },
+    "hero": {
+      "eyebrow": "Packages and pricing",
+      "title": "A setup fee to build it. A care plan to keep it running.",
+      "lede": "You pay half the setup fee up front and half at launch. You own your content and your domain from day one.",
+      "imageAlt": "A hand stacking gold blocks for website development, design, branding, custom development and online growth"
+    },
+    "step1": {
+      "eyebrow": "Step 1 · Setup fee",
+      "title": "Choose your website"
+    },
+    "extras": {
+      "eyebrow": "Add to any package",
+      "title": "Extras",
+      "items": [
+        {
+          "title": "Google Maps for every branch",
+          "text": "Google Business Profile set up for each location."
+        },
+        {
+          "title": "Professional email",
+          "text": "Addresses on your own domain, like info@yourcompany.so."
+        },
+        {
+          "title": "Product photos",
+          "text": "Product photography or editing of your existing photos."
+        },
+        {
+          "title": "Staff training",
+          "text": "Hands-on training for your team on the dashboard."
+        }
+      ]
+    },
+    "care": {
+      "eyebrow": "Step 2 · Care plan",
+      "title": "Keep it online, safe and up to date",
+      "lede": "Your staff update products, prices, branches and news themselves. Those never count as changes.",
+      "basic": {
+        "name": "Basic",
+        "items": [
+          "Hosting",
+          "Domain renewal",
+          "SSL security certificate",
+          "Backups and uptime checks",
+          "Dashboard access"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "items": [
+          "Everything in Basic",
+          "Up to {changes} small changes a month",
+          "Monthly visitor report"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "items": [
+          "Everything in Standard",
+          "Same-day support",
+          "One new section or feature every quarter",
+          "Google Business Profile management"
+        ]
+      }
+    },
+    "pay": {
+      "eyebrow": "How you pay",
+      "title": "Monthly or yearly, with money you already use",
+      "methods": [
+        "EVC Plus",
+        "Golis Sahal",
+        "Bank transfer"
+      ],
+      "steps": [
+        {
+          "title": "Yearly: 12 months for the price of 10",
+          "text": "Most businesses here choose this."
+        },
+        {
+          "title": "Monthly: invoice on the 1st",
+          "text": "Due within 7 days."
+        },
+        {
+          "title": "Cancel any time with 30 days’ notice",
+          "text": "We hand over all your content."
+        }
+      ]
+    },
+    "domains": {
+      "eyebrow": "Domains",
+      "title": "Your web address",
+      "lede": "New domains are always registered in your name. It is your business identity.",
+      "head": [
+        "Option",
+        "Example",
+        "Who pays",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "Free subdomain",
+          "yourshop.{platformDomain}",
+          "Included",
+          "Starter, small shops"
+        ],
+        [
+          "Your existing domain",
+          "yourcompany.com",
+          "You already own it; we point it to your new site",
+          "Businesses with a site today"
+        ],
+        [
+          "A new domain",
+          "hotelname.so",
+          "You, through the setup fee and care plan. About $10–20 a year for .com; .so costs more",
+          "Business and Premium"
+        ]
+      ]
+    },
+    "late": {
+      "eyebrow": "Plain terms",
+      "title": "If a payment is late",
+      "lede": "We warn you before every step, and we never delete your data.",
+      "head": [
+        "Days late",
+        "What happens"
+      ],
+      "rows": [
+        [
+          "7",
+          "A friendly reminder on WhatsApp"
+        ],
+        [
+          "30",
+          "Dashboard paused. Your website stays online"
+        ],
+        [
+          "60",
+          "Website paused with a “temporarily unavailable” page"
+        ],
+        [
+          "On payment",
+          "Everything restored the same day"
+        ]
+      ]
+    }
+  },
+  "how": {
+    "hero": {
+      "eyebrow": "How it works",
+      "title": "From first meeting to live site",
+      "lede": "A simple site can be live in an afternoon. With full content and design choices, 1–3 days. Most of the time goes into collecting your photos and text."
+    },
+    "steps": [
+      {
+        "title": "Meet and choose a package",
+        "text": "We show you a demo on your phone and agree what your site needs. You get a content checklist when you sign."
+      },
+      {
+        "title": "Pick your web address",
+        "text": "A free subdomain or your own domain."
+      },
+      {
+        "title": "Choose the look together",
+        "text": "Template, sections, logo, colors, fonts and motion style, with a live preview."
+      },
+      {
+        "title": "Add your first content",
+        "text": "Products, branches and your About text."
+      },
+      {
+        "title": "Connect your domain",
+        "text": "HTTPS security turns on automatically."
+      },
+      {
+        "title": "Get your login",
+        "text": "By email or WhatsApp. You see only your own business."
+      },
+      {
+        "title": "30 minutes of staff training, then go live",
+        "text": "Your team can update the site from day one."
+      }
+    ],
+    "dash": {
+      "eyebrow": "Your dashboard",
+      "title": "Your staff update the site. The design stays safe.",
+      "lede": "Sign in and change products, branches and news through simple forms. Nothing your team does can break the layout.",
+      "business": "[Your business]",
+      "menu": [
+        "Products",
+        "Branches",
+        "Partners & projects",
+        "News & gallery",
+        "Pages",
+        "Enquiries",
+        "Statistics",
+        "Settings"
+      ],
+      "products": "Products",
+      "rowName": "[Product name]",
+      "rowMeta": "[Size] · [Price]",
+      "onSale": "on sale",
+      "inStock": "In stock",
+      "featured": "Featured",
+      "example": "Example screen with sample rows",
+      "features": [
+        {
+          "title": "Products",
+          "text": "Departments, filters, prices, sale prices, photos, in-stock and featured switches."
+        },
+        {
+          "title": "Branches",
+          "text": "Address, phone, email, map pin and hours. Your Contact page fills itself."
+        },
+        {
+          "title": "Enquiries",
+          "text": "Contact form messages, forwarded to WhatsApp or email."
+        },
+        {
+          "title": "Statistics",
+          "text": "Visitors, top products and taps on “Order on WhatsApp”."
+        }
+      ]
+    },
+    "roles": {
+      "eyebrow": "Team roles",
+      "title": "Give each person the right access",
+      "head": [
+        "Role",
+        "Can do"
+      ],
+      "rows": [
+        [
+          "Owner",
+          "Everything on your site, including inviting staff"
+        ],
+        [
+          "Manager",
+          "Products, branches and enquiries"
+        ],
+        [
+          "Editor",
+          "News and gallery only"
+        ]
+      ],
+      "note": "Every piece of data belongs to one business, and that is checked on every request. No other business can see yours."
+    },
+    "checklist": {
+      "eyebrow": "What we need from you",
+      "title": "Your content checklist",
+      "items": [
+        "Logo",
+        "Product or service photos",
+        "Product names and prices",
+        "Address and phone for each branch",
+        "Opening hours",
+        "About text",
+        "Official spelling of your business name",
+        "WhatsApp number"
+      ]
+    }
+  },
+  "templates": {
+    "hero": {
+      "eyebrow": "Templates and design",
+      "title": "Your site will not look like your neighbour’s",
+      "lede": "Every site is built from sections you choose and arrange. Five hero styles, four card styles and three stats styles, plus your own fonts and colors, already give hundreds of combinations.",
+      "sampleTag": "Sample design",
+      "slides": [
+        {
+          "trade": "Restaurant",
+          "alt": "Sample restaurant website design on a browser window, next to a small bistro, a serving dish and a chef’s hat"
+        },
+        {
+          "trade": "Trading",
+          "alt": "Sample trading company website design on a browser window, next to a warehouse, a padlock and sacks of flour and sugar"
+        },
+        {
+          "trade": "Hotel",
+          "alt": "Sample hotel website design on a browser window, next to a small hotel building, a room key and a suitcase"
+        },
+        {
+          "trade": "Clinic",
+          "alt": "Sample clinic website design on a browser window, next to a clinic building, a stethoscope and an ambulance"
+        }
+      ]
+    },
+    "trades": {
+      "eyebrow": "Templates by trade",
+      "title": "See a real sample site for your trade",
+      "lede": "Each template is a working website. Look at the pictures, or open the live sample and click around, the way your customers would.",
+      "tabsLabel": "Choose a trade",
+      "sampleTag": "Sample site",
+      "sampleNote": "A sample site built by Bari Web to show this template.",
+      "visit": "Visit the live sample",
+      "visitNote": "Opens in a new tab",
+      "start": "Start with this template",
+      "noSample": "Sample site coming soon",
+      "noSampleText": "Ask us and we will show you similar work on WhatsApp.",
+      "picAlt": "{name} sample site on a {device}",
+      "devices": {
+        "desktop": "laptop",
+        "tablet": "tablet",
+        "phone": "phone"
+      },
+      "items": {
+        "trading": {
+          "tab": "Trading",
+          "name": "Trade Co",
+          "title": "Trading company",
+          "text": "For importers, wholesalers and distributors with several departments.",
+          "features": [
+            "Departments",
+            "Products with filters",
+            "Branches",
+            "Partners",
+            "WhatsApp sales"
+          ]
+        },
+        "hotel": {
+          "tab": "Hotel",
+          "name": "Mire Plaza",
+          "title": "Hotel",
+          "text": "For hotels and guesthouses that want guests to book before they land.",
+          "features": [
+            "Rooms",
+            "Prices per night",
+            "Facilities",
+            "Booking on WhatsApp"
+          ]
+        },
+        "shop": {
+          "tab": "Shop",
+          "name": "Carwo",
+          "title": "Shop",
+          "text": "For shops that sell products and take orders on WhatsApp.",
+          "features": [
+            "Products with prices",
+            "Collections",
+            "Lookbook",
+            "Order on WhatsApp"
+          ]
+        },
+        "clinic": {
+          "tab": "Clinic",
+          "name": "",
+          "title": "Clinic",
+          "text": "For clinics, hospitals and pharmacies.",
+          "features": [
+            "Doctors",
+            "Services",
+            "Opening hours",
+            "Appointments"
+          ]
+        },
+        "school": {
+          "tab": "School",
+          "name": "",
+          "title": "School",
+          "text": "For schools and training centres.",
+          "features": [
+            "Courses",
+            "Fees",
+            "Staff",
+            "Admissions"
+          ]
+        }
+      }
+    },
+    "mix": {
+      "eyebrow": "Mix and match",
+      "title": "Try it: build a sample site",
+      "lede": "Pick a version of each section, a colour and a motion style. The preview rebuilds as you tap. Your real site is put together the same way, with your own photos, words and colours.",
+      "groups": {
+        "hero": "Hero",
+        "cards": "Product cards",
+        "stats": "Stats",
+        "colour": "Colour",
+        "motion": "Motion"
+      },
+      "options": {
+        "hero": [
+          "Full photo",
+          "Split text and photo",
+          "Big headline",
+          "Video",
+          "Photo slider"
+        ],
+        "cards": [
+          "Photo on top",
+          "Photo on the side",
+          "Minimal list",
+          "Large showcase"
+        ],
+        "stats": [
+          "Number tiles",
+          "Horizontal strip",
+          "Animated counters"
+        ]
+      },
+      "colours": [
+        "Harbour blue",
+        "Leaf green",
+        "Clay red",
+        "Night violet"
+      ],
+      "motion": [
+        {
+          "key": "calm",
+          "title": "Calm",
+          "text": "Gentle fades. For clinics and law firms."
+        },
+        {
+          "key": "lively",
+          "title": "Lively",
+          "text": "Sliding sections, a moving band, floating badges."
+        },
+        {
+          "key": "bold",
+          "title": "Bold",
+          "text": "Large movements and animated counters."
+        },
+        {
+          "key": "none",
+          "title": "None",
+          "text": "No animation. For very old phones."
+        }
+      ],
+      "motionNote": "Every style uses light effects that stay fast on low-end phones, and switches off for visitors who ask their phone for less motion.",
+      "reducedNote": "Your phone asks for less motion, so the preview does not animate.",
+      "count": "{count} combinations from these five choices alone.",
+      "also": "Also to choose",
+      "more": [
+        {
+          "name": "Departments",
+          "versions": [
+            "Card grid",
+            "Tall image tiles",
+            "Icon list"
+          ]
+        },
+        {
+          "name": "Navigation",
+          "versions": [
+            "Top bar",
+            "Centered logo",
+            "Side menu on mobile"
+          ]
+        }
+      ],
+      "sampleTag": "Sample design",
+      "sampleLabel": "Preview of a sample {trade} website",
+      "followNote": "The preview follows the trade you picked above.",
+      "samples": {
+        "trading": {
+          "name": "[Sample trading co.]",
+          "nav": [
+            "Products",
+            "Branches"
+          ],
+          "title": "Wholesale from Bosaso port",
+          "line": "Food, building materials and more",
+          "headline": "Quality goods, delivered",
+          "cta": "WhatsApp sales",
+          "badge": "New stock",
+          "items": [
+            "Rice and pasta",
+            "Cement",
+            "Engine oil"
+          ],
+          "price": "$[price]",
+          "stats": [
+            {
+              "value": "[5]",
+              "label": "departments"
+            },
+            {
+              "value": "[3]",
+              "label": "branches"
+            },
+            {
+              "value": "[20]",
+              "label": "years trading"
+            }
+          ]
+        },
+        "hotel": {
+          "name": "[Sample hotel]",
+          "nav": [
+            "Rooms",
+            "Contact"
+          ],
+          "title": "A calm stay by Bosaso port",
+          "line": "Rooms from $[price] a night",
+          "headline": "Sleep well by the port",
+          "cta": "Book on WhatsApp",
+          "badge": "Free Wi-Fi",
+          "items": [
+            "Single room",
+            "Double room",
+            "Family suite"
+          ],
+          "price": "$[price]",
+          "stats": [
+            {
+              "value": "[24]",
+              "label": "rooms"
+            },
+            {
+              "value": "[10]",
+              "label": "years open"
+            },
+            {
+              "value": "[4.8]",
+              "label": "guest rating"
+            }
+          ]
+        },
+        "shop": {
+          "name": "[Sample shop]",
+          "nav": [
+            "Shop",
+            "Lookbook"
+          ],
+          "title": "New drop out now",
+          "line": "Order on WhatsApp, pick up in store",
+          "headline": "Wear it loud",
+          "cta": "Order on WhatsApp",
+          "badge": "New",
+          "items": [
+            "Jersey",
+            "Jacket",
+            "Sneakers"
+          ],
+          "price": "$[price]",
+          "stats": [
+            {
+              "value": "[120]",
+              "label": "products"
+            },
+            {
+              "value": "[2]",
+              "label": "stores"
+            },
+            {
+              "value": "[4.9]",
+              "label": "rating"
+            }
+          ]
+        },
+        "clinic": {
+          "name": "[Sample clinic]",
+          "nav": [
+            "Doctors",
+            "Services"
+          ],
+          "title": "Care you can trust in Qardho",
+          "line": "Open [8:00–20:00], every day",
+          "headline": "Book a visit in one message",
+          "cta": "Book on WhatsApp",
+          "badge": "Open today",
+          "items": [
+            "Check-up",
+            "Dental",
+            "Lab tests"
+          ],
+          "price": "$[price]",
+          "stats": [
+            {
+              "value": "[6]",
+              "label": "doctors"
+            },
+            {
+              "value": "[12]",
+              "label": "services"
+            },
+            {
+              "value": "[15]",
+              "label": "years open"
+            }
+          ]
+        },
+        "school": {
+          "name": "[Sample school]",
+          "nav": [
+            "Courses",
+            "Admissions"
+          ],
+          "title": "Learn in Somali and English",
+          "line": "Admissions open for [2027]",
+          "headline": "Your future starts here",
+          "cta": "Ask on WhatsApp",
+          "badge": "Enrol now",
+          "items": [
+            "Primary",
+            "Secondary",
+            "English course"
+          ],
+          "price": "$[fee]",
+          "stats": [
+            {
+              "value": "[400]",
+              "label": "students"
+            },
+            {
+              "value": "[25]",
+              "label": "teachers"
+            },
+            {
+              "value": "[10]",
+              "label": "years open"
+            }
+          ]
+        }
+      }
+    },
+    "cta": {
+      "quote": "Need something no template has, like a booking calendar? We build it for you on the Premium package.",
+      "button": "Ask about Premium"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "About Bari Web",
+      "title": "A web studio from the Bari region, for the Bari region",
+      "lede": "Most businesses in Bosaso, Qardho and nearby cities have no website, or one that is out of date. We build modern sites that put them on Google and earn the trust of customers abroad.",
+      "imageAlt": "Silhouettes of a team shaking hands at sunset, high above a city at night, with BARI WEB written across the sky"
+    },
+    "story": {
+      "eyebrow": "Our story",
+      "title": "Why we started",
+      "library": "We start with one business at a time, and every site we build adds to a library of sections: heroes, product cards, branch lists, WhatsApp buttons. That makes each new site faster to build than the last, and it grows into one platform where every business manages its own site."
+    },
+    "promise": {
+      "eyebrow": "What we promise",
+      "items": [
+        "You own your domain and your content from day one",
+        "We never delete your data",
+        "Plain, one-page agreement",
+        "Support in person, not only by email",
+        "Sites made to load fast on mobile data"
+      ]
+    },
+    "team": {
+      "eyebrow": "Team",
+      "title": "The people you will meet"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Get started",
+      "title": "Let’s talk about your website",
+      "lede": "Tell us about your business. We will reply on WhatsApp and arrange a free demo on your phone."
+    },
+    "labels": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "office": "Office",
+      "hours": "Hours"
+    },
+    "form": {
+      "name": "Your name",
+      "business": "Business name",
+      "type": "Type of business",
+      "types": [
+        "Trading or import",
+        "Hotel or guesthouse",
+        "Clinic, hospital or pharmacy",
+        "School or training centre",
+        "Shipping or logistics",
+        "Exporter",
+        "Construction or supply",
+        "Restaurant, real estate or car rental",
+        "Other"
+      ],
+      "city": "City",
+      "cityPlaceholder": "Bosaso, Qardho…",
+      "whatsapp": "WhatsApp number",
+      "package": "Package you are interested in",
+      "notSure": "Not sure yet",
+      "message": "Anything else?",
+      "messagePlaceholder": "Do you have a website today? What do you want it to do?",
+      "submit": "Send on WhatsApp",
+      "sentNote": "WhatsApp should open with your message ready to send. If it doesn’t, message us on the number shown here.",
+      "noNumber": "The WhatsApp number isn’t set up yet, so this form can’t send anything.",
+      "required": "Please fill in your name, business name and WhatsApp number.",
+      "intro": "Hello Bari Web, I would like a website.",
+      "template": "Template"
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "title": "What owners ask us"
+    }
+  },
+  "footer": {
+    "about": "Websites in Somali and English for businesses in Bosaso, Qardho and nearby cities.",
+    "site": "Site",
+    "contact": "Contact",
+    "rights": "Bari Web",
+    "payments": "Paid by EVC Plus · Golis Sahal · bank transfer"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn’t exist.",
+    "home": "Back to the home page"
+  }
+}

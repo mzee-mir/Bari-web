@@ -1,0 +1,6 @@
+studio
+.claude
+dist
+*.log
+.env.local
+.env

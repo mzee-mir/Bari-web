@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "title": "",
+    "description": ""
+  },
+  "nav": {
+    "home": "",
+    "packages": "",
+    "howItWorks": "",
+    "templates": "",
+    "about": "",
+    "contact": "",
+    "getStarted": "",
+    "menu": "",
+    "mainNav": "",
+    "language": "",
+    "english": "",
+    "somali": ""
+  },
+  "common": {
+    "whatsapp": "",
+    "chatOnWhatsapp": "",
+    "talkOnWhatsapp": "",
+    "seePackages": "",
+    "sampleDesign": "",
+    "readyIn": "",
+    "oneTime": "",
+    "perMonth": "",
+    "recommended": "",
+    "mostChosen": "",
+    "choose": ""
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "",
+      "titleA": "",
+      "titleB": "",
+      "lede": "",
+      "cities": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "samplesLabel": "",
+      "sets": {
+        "clinic": {
+          "name": "",
+          "label": ""
+        },
+        "trading": {
+          "name": "",
+          "label": ""
+        },
+        "hotel": {
+          "name": "",
+          "label": ""
+        }
+      }
+    },
+    "adds": {
+      "eyebrow": "",
+      "title": "",
+      "google": {
+        "title": "",
+        "text": "",
+        "query": "",
+        "suggestions": [
+          "",
+          "",
+          ""
+        ],
+        "pinTitle": "",
+        "pinOpen": ""
+      },
+      "trust": {
+        "title": "",
+        "text": "",
+        "who": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "tenders": {
+        "title": "",
+        "textA": "",
+        "textB": "",
+        "ownDomain": ""
+      },
+      "languages": {
+        "title": "",
+        "text": "",
+        "switchLabel": ""
+      }
+    },
+    "trades": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "railLabel": "",
+      "includes": "",
+      "items": {
+        "trading": {
+          "short": "",
+          "eyebrow": "",
+          "title": "",
+          "why": "",
+          "chips": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "link": "",
+          "alt": ""
+        },
+        "hotel": {
+          "short": "",
+          "eyebrow": "",
+          "title": "",
+          "why": "",
+          "chips": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "link": "",
+          "alt": ""
+        },
+        "clinic": {
+          "short": "",
+          "eyebrow": "",
+          "title": "",
+          "why": "",
+          "chips": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "link": "",
+          "alt": ""
+        },
+        "construction": {
+          "short": "",
+          "eyebrow": "",
+          "title": "",
+          "why": "",
+          "chips": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "link": "",
+          "alt": ""
+        },
+        "restaurant": {
+          "short": "",
+          "eyebrow": "",
+          "title": "",
+          "why": "",
+          "chips": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "link": "",
+          "alt": ""
+        }
+      },
+      "alsoEyebrow": "",
+      "also": [
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        }
+      ]
+    },
+    "local": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "items": [
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        }
+      ]
+    },
+    "packages": {
+      "eyebrow": "",
+      "title": "",
+      "compare": ""
+    },
+    "project": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "addsTitle": "",
+      "adds": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "note": ""
+    },
+    "cta": {
+      "quote": "",
+      "button": ""
+    }
+  },
+  "packages": {
+    "list": {
+      "starter": {
+        "name": "",
+        "desc": "",
+        "time": "",
+        "items": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "business": {
+        "name": "",
+        "desc": "",
+        "time": "",
+        "items": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "premium": {
+        "name": "",
+        "desc": "",
+        "time": "",
+        "items": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    "hero": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "imageAlt": ""
+    },
+    "step1": {
+      "eyebrow": "",
+      "title": ""
+    },
+    "extras": {
+      "eyebrow": "",
+      "title": "",
+      "items": [
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        }
+      ]
+    },
+    "care": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "basic": {
+        "name": "",
+        "items": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "standard": {
+        "name": "",
+        "items": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "premium": {
+        "name": "",
+        "items": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    "pay": {
+      "eyebrow": "",
+      "title": "",
+      "methods": [
+        "",
+        "",
+        ""
+      ],
+      "steps": [
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        }
+      ]
+    },
+    "domains": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "head": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "late": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "head": [
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    }
+  },
+  "how": {
+    "hero": {
+      "eyebrow": "",
+      "title": "",
+      "lede": ""
+    },
+    "steps": [
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      }
+    ],
+    "dash": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "business": "",
+      "menu": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "products": "",
+      "rowName": "",
+      "rowMeta": "",
+      "onSale": "",
+      "inStock": "",
+      "featured": "",
+      "example": "",
+      "features": [
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        },
+        {
+          "title": "",
+          "text": ""
+        }
+      ]
+    },
+    "roles": {
+      "eyebrow": "",
+      "title": "",
+      "head": [
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ],
+      "note": ""
+    },
+    "checklist": {
+      "eyebrow": "",
+      "title": "",
+      "items": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  },
+  "templates": {
+    "hero": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "sampleTag": "",
+      "slides": [
+        {
+          "trade": "",
+          "alt": ""
+        },
+        {
+          "trade": "",
+          "alt": ""
+        },
+        {
+          "trade": "",
+          "alt": ""
+        },
+        {
+          "trade": "",
+          "alt": ""
+        }
+      ]
+    },
+    "trades": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "tabsLabel": "",
+      "sampleTag": "",
+      "sampleNote": "",
+      "visit": "",
+      "visitNote": "",
+      "start": "",
+      "noSample": "",
+      "noSampleText": "",
+      "picAlt": "",
+      "devices": {
+        "desktop": "",
+        "tablet": "",
+        "phone": ""
+      },
+      "items": {
+        "trading": {
+          "tab": "",
+          "name": "",
+          "title": "",
+          "text": "",
+          "features": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "hotel": {
+          "tab": "",
+          "name": "",
+          "title": "",
+          "text": "",
+          "features": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "shop": {
+          "tab": "",
+          "name": "",
+          "title": "",
+          "text": "",
+          "features": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "clinic": {
+          "tab": "",
+          "name": "",
+          "title": "",
+          "text": "",
+          "features": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "school": {
+          "tab": "",
+          "name": "",
+          "title": "",
+          "text": "",
+          "features": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      }
+    },
+    "mix": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "groups": {
+        "hero": "",
+        "cards": "",
+        "stats": "",
+        "colour": "",
+        "motion": ""
+      },
+      "options": {
+        "hero": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "cards": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "stats": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "colours": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "motion": [
+        {
+          "key": "",
+          "title": "",
+          "text": ""
+        },
+        {
+          "key": "",
+          "title": "",
+          "text": ""
+        },
+        {
+          "key": "",
+          "title": "",
+          "text": ""
+        },
+        {
+          "key": "",
+          "title": "",
+          "text": ""
+        }
+      ],
+      "motionNote": "",
+      "reducedNote": "",
+      "count": "",
+      "also": "",
+      "more": [
+        {
+          "name": "",
+          "versions": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "name": "",
+          "versions": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ],
+      "sampleTag": "",
+      "sampleLabel": "",
+      "followNote": "",
+      "samples": {
+        "trading": {
+          "name": "",
+          "nav": [
+            "",
+            ""
+          ],
+          "title": "",
+          "line": "",
+          "headline": "",
+          "cta": "",
+          "badge": "",
+          "items": [
+            "",
+            "",
+            ""
+          ],
+          "price": "",
+          "stats": [
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            }
+          ]
+        },
+        "hotel": {
+          "name": "",
+          "nav": [
+            "",
+            ""
+          ],
+          "title": "",
+          "line": "",
+          "headline": "",
+          "cta": "",
+          "badge": "",
+          "items": [
+            "",
+            "",
+            ""
+          ],
+          "price": "",
+          "stats": [
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            }
+          ]
+        },
+        "shop": {
+          "name": "",
+          "nav": [
+            "",
+            ""
+          ],
+          "title": "",
+          "line": "",
+          "headline": "",
+          "cta": "",
+          "badge": "",
+          "items": [
+            "",
+            "",
+            ""
+          ],
+          "price": "",
+          "stats": [
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            }
+          ]
+        },
+        "clinic": {
+          "name": "",
+          "nav": [
+            "",
+            ""
+          ],
+          "title": "",
+          "line": "",
+          "headline": "",
+          "cta": "",
+          "badge": "",
+          "items": [
+            "",
+            "",
+            ""
+          ],
+          "price": "",
+          "stats": [
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            }
+          ]
+        },
+        "school": {
+          "name": "",
+          "nav": [
+            "",
+            ""
+          ],
+          "title": "",
+          "line": "",
+          "headline": "",
+          "cta": "",
+          "badge": "",
+          "items": [
+            "",
+            "",
+            ""
+          ],
+          "price": "",
+          "stats": [
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            },
+            {
+              "value": "",
+              "label": ""
+            }
+          ]
+        }
+      }
+    },
+    "cta": {
+      "quote": "",
+      "button": ""
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "",
+      "title": "",
+      "lede": "",
+      "imageAlt": ""
+    },
+    "story": {
+      "eyebrow": "",
+      "title": "",
+      "library": ""
+    },
+    "promise": {
+      "eyebrow": "",
+      "items": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "team": {
+      "eyebrow": "",
+      "title": ""
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "",
+      "title": "",
+      "lede": ""
+    },
+    "labels": {
+      "whatsapp": "",
+      "email": "",
+      "office": "",
+      "hours": ""
+    },
+    "form": {
+      "name": "",
+      "business": "",
+      "type": "",
+      "types": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "city": "",
+      "cityPlaceholder": "",
+      "whatsapp": "",
+      "package": "",
+      "notSure": "",
+      "message": "",
+      "messagePlaceholder": "",
+      "submit": "",
+      "sentNote": "",
+      "noNumber": "",
+      "required": "",
+      "intro": "",
+      "template": ""
+    },
+    "faq": {
+      "eyebrow": "",
+      "title": ""
+    }
+  },
+  "footer": {
+    "about": "",
+    "site": "",
+    "contact": "",
+    "rights": "",
+    "payments": ""
+  },
+  "notFound": {
+    "title": "",
+    "text": "",
+    "home": ""
+  }
+}

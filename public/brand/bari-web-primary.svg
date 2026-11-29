@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 340" width="2160" height="680" role="img" aria-label="Bari Web logo">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&amp;display=swap');
+      .wordmark { font-family: 'Black Ops One', Impact, sans-serif; font-weight: 400; }
+      .tagline { font-family: Arial, sans-serif; font-weight: 500; letter-spacing: 8px; }
+    </style>
+    
+  </defs>
+  
+  <g transform="translate(20 5) scale(.82)">
+    
+  <path fill="#0B1F44" fill-rule="evenodd" d="
+    M116 28 H300
+    C370 28 407 66 407 119
+    C407 151 392 174 365 188
+    C399 202 420 229 420 267
+    C420 326 377 360 310 360
+    H226 L166 301 L108 360 H24 L166 217
+    L232 283 H308
+    C335 283 350 270 350 250
+    C350 230 335 218 308 218
+    H236 L190 171 H307
+    C332 171 347 159 347 140
+    C347 121 332 109 307 109
+    H144 Z"/>
+  <path fill="#FBBF24" d="M8 123 L111 190 L8 257 Z"/>
+
+  </g>
+  <path d="M390 48 V300" stroke="#0B1F44" stroke-width="3"/>
+  <text class="wordmark" x="435" y="176" font-size="108" fill="#0B1F44" letter-spacing="1">BARI WEB</text>
+  <text class="tagline" x="441" y="236" font-size="23" fill="#0B1F44">BUILD</text>
+  <circle cx="548" cy="228" r="6" fill="#FBBF24"/>
+  <text class="tagline" x="580" y="236" font-size="23" fill="#0B1F44">GROW</text>
+  <circle cx="708" cy="228" r="6" fill="#FBBF24"/>
+  <text class="tagline" x="740" y="236" font-size="23" fill="#0B1F44">THRIVE</text>
+
+</svg>
