@@ -1,990 +1,990 @@
 {
   "meta": {
-    "title": "",
-    "description": ""
+    "title": "Bari Web: websites for businesses in the Bari region",
+    "description": "Fast, mobile-first websites in Somali and English for businesses in Bosaso, Qardho and nearby cities."
   },
   "nav": {
-    "home": "",
-    "packages": "",
-    "howItWorks": "",
-    "templates": "",
-    "about": "",
-    "contact": "",
-    "getStarted": "",
-    "menu": "",
-    "mainNav": "",
-    "language": "",
-    "english": "",
-    "somali": ""
+    "home": "Bogga Hore",
+    "packages": "Xirmooyinka",
+    "howItWorks": "Sida ay u shaqeyso",
+    "templates": "Naqshadaha Tusaalaha",
+    "about": "Nagu Saabsan",
+    "contact": "Xiriir",
+    "getStarted": "Bilow",
+    "menu": "Liiska",
+    "mainNav": "Ugu Muhiimsan",
+    "language": "Luqadda",
+    "english": "Ingiriisi",
+    "somali": "Soomaali"
   },
   "common": {
-    "whatsapp": "",
-    "chatOnWhatsapp": "",
-    "talkOnWhatsapp": "",
-    "seePackages": "",
-    "sampleDesign": "",
-    "readyIn": "",
-    "oneTime": "",
-    "perMonth": "",
-    "recommended": "",
-    "mostChosen": "",
-    "choose": ""
+    "whatsapp": "WhatsApp",
+    "chatOnWhatsapp": "Nagala hadal WhatsApp",
+    "talkOnWhatsapp": "Nagula soo xiriir WhatsApp",
+    "seePackages": "Eeg xirmooyinka",
+    "sampleDesign": "Naqshad tusaale ah",
+    "readyIn": "Diyaar ku ah:",
+    "oneTime": "hal mar, 50% hormaris",
+    "perMonth": "/ bishii",
+    "recommended": "Lagu taliyey",
+    "mostChosen": "Kan ugu la dookha badan",
+    "choose": "Dooro {name}"
   },
   "home": {
     "hero": {
-      "eyebrow": "",
-      "titleA": "",
-      "titleB": "",
-      "lede": "",
+      "eyebrow": "Website-yo loogu talagalay ganacsiyada gobolka Bari",
+      "titleA": "Google ha lagaa helo.",
+      "titleB": "Dalabaadka ku qaado WhatsApp.",
+      "lede": "Website-yo degdeg ah oo marka hore loogu talagalay taleefannada, kuna qoran Af-Soomaali iyo Ingiriisi, kuwaas oo loogu talagalay dukaamada, hoteellada, rugaha caafimaadka, iskuullada iyo ganacsatada. Waxaad bixisaa khidmad dejin oo hal mar ah, kadibna qorshe daryeel oo website-kaaga ku haya khadka, ammaan ah, isla markaana casri ah.",
       "cities": [
-        "",
-        "",
-        "",
-        ""
+        "Boosaaso",
+        "Qardho",
+        "iyo magaalooyinka u dhow",
+        "· taageero fool-ka-fool ah"
       ],
-      "samplesLabel": "",
+      "samplesLabel": "Website-yo tusaale ah",
       "sets": {
         "clinic": {
-          "name": "",
-          "label": ""
+          "name": "Rug caafimaad",
+          "label": "Website tusaale u ah rug caafimaad, oo ka muuqda kombiyuutar weyn, laptop iyo taleefan"
         },
         "trading": {
-          "name": "",
-          "label": ""
+          "name": "Ganacsi",
+          "label": "Website tusaale u ah shirkad ganacsi, oo ka muuqda kombiyuutar weyn, tablet iyo taleefan"
         },
         "hotel": {
-          "name": "",
-          "label": ""
+          "name": "Hoteel",
+          "label": "Website tusaale u ah hoteel, oo ka muuqda laptop, tablet iyo taleefan"
         }
       }
     },
     "adds": {
-      "eyebrow": "",
-      "title": "",
+      "eyebrow": "Hore ayaad u leedahay Facebook iyo WhatsApp",
+      "title": "Waa kuwan faa'iidooyinka uu website-ku kuu kordhinayo",
       "google": {
-        "title": "",
-        "text": "",
-        "query": "",
+        "title": "Google iyo Maps ayaa lagaa helayaa",
+        "text": "Soo muuqo marka qof raadiyo “hotel Bosaso” ama “clinic Qardho”.",
+        "query": "hoteel Boosaaso",
         "suggestions": [
-          "",
-          "",
-          ""
+          "hoteel Boosaaso",
+          "hoteel Boosaaso oo dekedda u dhow",
+          "rug caafimaad Qardho"
         ],
-        "pinTitle": "",
-        "pinOpen": ""
+        "pinTitle": "Ganacsigaaga",
+        "pinOpen": "Hadda furan"
       },
       "trust": {
-        "title": "",
-        "text": "",
+        "title": "Kalsooni laga helo meel fog",
+        "text": "Macaamiisha qurbo-joogta ah, hay'adaha aan dawliga ahayn, hay'adaha Qaramada Midoobay iyo bahwadaagta shisheeye waxay website-kaaga eegaan ka hor inta aysan ballansan, heshiis saxiixin ama lacag dirin.",
         "who": [
-          "",
-          "",
-          "",
-          ""
+          "Macaamiisha qurbo-joogta",
+          "Hay'adaha aan dawliga ahayn",
+          "Hay'adaha Qaramada Midoobay",
+          "Bahwadaagta shisheeye"
         ]
       },
       "tenders": {
-        "title": "",
-        "textA": "",
-        "textB": "",
-        "ownDomain": ""
+        "title": "Qandaraasyo lagu kalsoonaan karo",
+        "textA": "Website iyo iimayl xirfadeed sida",
+        "textB": "ayaa dalabyadaada ka dhigaya kuwo rasmi ah oo la aamini karo.",
+        "ownDomain": "Domain kuu gaar ah"
       },
       "languages": {
-        "title": "",
-        "text": "",
-        "switchLabel": ""
+        "title": "Laba luqadood",
+        "text": "Hal website oo ku qoran Af-Soomaali iyo Ingiriisi, si booqdayaasha gudaha iyo kuwa caalamiga ahba ay si fudud ugu isticmaalaan.",
+        "switchLabel": "Kaarkaan ku muuji luqadda"
       }
     },
     "trades": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
-      "railLabel": "",
-      "includes": "",
+      "eyebrow": "Cidda aan website-yada u dhisno",
+      "title": "Website ku habboon ganacsigaaga",
+      "lede": "Hoteelku wuxuu u baahan yahay qolal iyo qiimayaal. Rugta caafimaadkuna waxay u baahan tahay dhakhaatiir iyo saacadaha shaqada. Website kasta waxaa laga dhisaa qaybaha uu ganacsigaasi dhab ahaan u baahan yahay.",
+      "railLabel": "Cidda aan website-yada u dhisno",
+      "includes": "Waxyaabaha website-ku ka kooban yahay",
       "items": {
         "trading": {
-          "short": "",
-          "eyebrow": "",
-          "title": "",
-          "why": "",
+          "short": "Ganacsi",
+          "eyebrow": "Shirkadaha ganacsiga iyo soo-dejiyeyaasha",
+          "title": "Internet-ka uga muuqo sida baaxadda ganacsigaaga dhabta ah",
+          "why": "Alaab-qeybiyeyaasha shisheeye, bahwadaagta iyo jumladleydu waxay website-kaaga eegaan ka hor inta aysan kula macaamilin.",
           "chips": [
-            "",
-            "",
-            "",
-            "",
-            ""
+            "Qaybaha ganacsiga",
+            "Alaabo leh shaandheyn",
+            "Ka dalbo WhatsApp",
+            "Dhammaan laamaha",
+            "Bahwadaagta"
           ],
-          "link": "",
-          "alt": ""
+          "link": "Eeg naqshadda ganacsiga →",
+          "alt": "Website tusaale u ah shirkad ganacsi oo leh qaybo, adeegyo iyo alaabo"
         },
         "hotel": {
-          "short": "",
-          "eyebrow": "",
-          "title": "",
-          "why": "",
+          "short": "Hotels",
+          "eyebrow": "Hoteellada iyo guryaha martida",
+          "title": "Ballanso martida ka hor inta aysan soo degin",
+          "why": "Booqdayaasha iyo shaqaalaha hay'adaha aan dawliga ahayn waxay horay u sii qabsadaan qolalka, badanaa iyagoo dibadda jooga, waxayna rabaan inay marka hore arkaan qolalka.",
           "chips": [
-            "",
-            "",
-            "",
-            "",
-            ""
+            "Qolal",
+            "Qiimaha habeenkii",
+            "Adeegyada iyo qalabka",
+            "Ku ballanso WhatsApp",
+            "Khariidad"
           ],
-          "link": "",
-          "alt": ""
+          "link": "Eeg naqshadda hoteelka →",
+          "alt": "Website tusaale u ah hoteel leh qolal iyo adeegyo"
         },
         "clinic": {
-          "short": "",
-          "eyebrow": "",
-          "title": "",
-          "why": "",
+          "short": "Clinics",
+          "eyebrow": "Isbitaallada, rugaha caafimaadka iyo farmashiyeyaasha",
+          "title": "Kasbo kalsoonida bukaanka ka hor inta uusan kuu imaan",
+          "why": "Qoysasku waxay rabaan inay ogaadaan adeegyadaada, dhakhaatiirtaada iyo saacadaha aad furan tahay.",
           "chips": [
-            "",
-            "",
-            "",
-            ""
+            "Dhakhaatiir",
+            "Adeegyo",
+            "Saacadaha shaqada",
+            "Ballamo"
           ],
-          "link": "",
-          "alt": ""
+          "link": "Eeg naqshadda rugta caafimaadka →",
+          "alt": "Website tusaale u ah rug caafimaad leh qaybo iyo adeegyada bukaanka"
         },
         "construction": {
-          "short": "",
-          "eyebrow": "",
-          "title": "",
-          "why": "",
+          "short": "Dhismaha",
+          "eyebrow": "Shirkadaha dhismaha iyo sahayda",
+          "title": "Dalabyadaada qandaraasyada ka dhig kuwo lagu kalsoonaan karo",
+          "why": "Qandaraasyada hay'adaha aan dawliga ahayn iyo dowladda waxay filayaan in shirkaddu leedahay website rasmi ah iyo iimayl xirfadeed.",
           "chips": [
-            "",
-            "",
-            "",
-            "",
-            ""
+            "Mashaariic",
+            "Bahwadaagta",
+            "Agab",
+            "Foomka codsiga",
+            "info@ email"
           ],
-          "link": "",
-          "alt": ""
+          "link": "Weydii website-ka dhismaha →",
+          "alt": "Website tusaale u ah shirkad dhisme iyo sahay"
         },
         "restaurant": {
-          "short": "",
-          "eyebrow": "",
-          "title": "",
-          "why": "",
+          "short": "Makhaayado",
+          "eyebrow": "Makhaayadaha, guryaha iyo kirada baabuurta",
+          "title": "Noqo ganacsiga ay helaan dadka agagaarkaaga wax ka raadinaya",
+          "why": "Macaamiisha deegaanka waxay wax ka raadiyaan taleefannadooda. Tus liiska cuntadaada ama adeegyadaada, una oggolow inay hal taabasho farriin kuugu soo diraan.",
           "chips": [
-            "",
-            "",
-            "",
-            "",
-            ""
+            "Liiska cuntooyinka ama adeegyada",
+            "Qiimayaal",
+            "Ka dalbo WhatsApp",
+            "Khariidad",
+            "Saacadaha shaqada"
           ],
-          "link": "",
-          "alt": ""
+          "link": "Weydii website-ka ganacsigaaga →",
+          "alt": "Website tusaale u ah makhaayad leh cuntooyin iyo doorashooyin cunto"
         }
       },
-      "alsoEyebrow": "",
+      "alsoEyebrow": "Waxaan sidoo kale u dhisnaa",
       "also": [
         {
-          "title": "",
-          "text": ""
+          "title": "Iskuullada iyo xarumaha tababarka",
+          "text": "Koorsooyinka, khidmadaha, shaqaalaha iyo diiwaangelinta, si waalidiintu kalsooni u helaan."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Dekedaha, maraakiibta iyo saadka",
+          "text": "Loogu talagalay macaamiisha caalamiga ah ee ka shaqeeya agagaarka dekedda Boosaaso."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Dhoofiyeyaasha",
+          "text": "Xoolaha nool, fooxa iyo kalluunka oo loo soo bandhigo iibsadayaasha dibadda."
         }
       ]
     },
     "local": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
+      "eyebrow": "Sababta loo doorto shirkad maxalli ah",
+      "title": "Loo dhisay habka ganacsigu halkan uga shaqeeyo",
+      "lede": "Adeegyada caalamiga ah ee website-yada lagu dhisto looma samayn ganacsiyada Soomaaliyeed. Annaguse waan u samaynay.",
       "items": [
         {
-          "title": "",
-          "text": ""
+          "title": "Somali and English",
+          "text": "Qoraal kasta oo website-kaaga ku jira wuxuu noqon karaa labada luqadood."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Dalab-qaadasho WhatsApp ku salaysan",
+          "text": "Badhan “Ka dalbo WhatsApp” ah halkii laga isticmaali lahaa lacag-bixin kaar."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Lacag-bixin maxalli ah",
+          "text": "Noogu bixi EVC Plus, Golis Sahal ama xawaalad bangi."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Annaga ayaa kuu imaanayna",
+          "text": "Kulammo, tababar iyo taageero fool-ka-fool ah oo ka dhacaya Boosaaso iyo magaalooyinka u dhow."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Degdeg xitaa marka internet-ku gaabis yahay",
+          "text": "Bogag fudud oo si dhakhso ah ugu furma taleefannada, xitaa marka xogta internet-ku qaali tahay."
         }
       ]
     },
     "packages": {
-      "eyebrow": "",
-      "title": "",
-      "compare": ""
+      "eyebrow": "Xirmooyinka",
+      "title": "Saddex hab oo aad ku bilaabi karto",
+      "compare": "Isbarbar dhig xirmooyinka iyo qorshayaasha daryeelka"
     },
     "project": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
-      "addsTitle": "",
+      "eyebrow": "Mashruuceennii ugu horreeyay",
+      "title": "Dib-u-naqshadeyn shirkad ganacsi oo si fiican uga dhisan Boosaaso",
+      "lede": "Toban bog: qaybaha ganacsiga, alaabo leh badhamada “Ka dalbo WhatsApp”, bahwadaagta, wararka iyo dhammaan xafiisyada oo ku jira hal bog xiriir, iyo dashboard ay shaqaaluhu iskood ugu cusboonaysiin karaan xogta.",
+      "addsTitle": "Waxyaabaha website-ka cusub ku kordhinayo",
       "adds": [
-        "",
-        "",
-        "",
-        ""
+        "Faahfaahinta xiriirka xafiis kasta, gudaha iyo dibaddaba",
+        "Kaarka alaab kasta oo leh shaandheyn iyo badhanka “Ka dalbo WhatsApp”",
+        "Warar ku qoran Af-Soomaali iyo Ingiriisi oo loogu talagalay bahwadaagta shisheeye",
+        "Dashboard ay shaqaaluhu iskood ugu cusboonaysiin karaan alaabta iyo laamaha"
       ],
-      "note": ""
+      "note": "Halkan waxaa loogu soo bandhigay tusaale mashruuc oo qabyo ah. Qoraalka kama dambaysta ah waxaa lala waafajin doonaa macmiilka."
     },
     "cta": {
-      "quote": "",
-      "button": ""
+      "quote": "Hal khidmad oo lagu dhisayo. Qorshe daryeel sannadle ah: bixi 10 bilood, hel 12 bilood.",
+      "button": "Taleefankaaga ku qabso bandhig tijaabo ah oo bilaash ah"
     }
   },
   "packages": {
     "list": {
       "starter": {
-        "name": "",
-        "desc": "",
-        "time": "",
+        "name": "Starter",
+        "desc": "Joogitaan internet oo fudud oo degdeg ah.",
+        "time": "Saacadaha",
         "items": [
-          "",
-          "",
-          "",
-          "",
-          ""
+          "1–3 bog oo laga soo xulay naqshad diyaar ah",
+          "Astaantaada, midabbadaada iyo faraha qoraalka",
+          "Badhamada WhatsApp iyo wicitaanka",
+          "Khariidadda goobta dukaankaaga",
+          "Subdomain bilaash ah"
         ]
       },
       "business": {
-        "name": "",
-        "desc": "",
-        "time": "",
+        "name": "Business",
+        "desc": "Website dhammaystiran oo shaqaalahaagu cusboonaysiin karaan.",
+        "time": "1–3 maalmood",
         "items": [
-          "",
-          "",
-          "",
-          "",
-          "",
-          ""
+          "5–8 bog, oo leh qaybaha ku habboon ganacsigaaga",
+          "Somali and English",
+          "Dashboard ay shaqaalahaagu isticmaalaan",
+          "Foomka xiriirka",
+          "Google Business Profile",
+          "Domain kuu gaar ah"
         ]
       },
       "premium": {
-        "name": "",
-        "desc": "",
-        "time": "",
+        "name": "Heer Sare",
+        "desc": "Naqshad gaar kuu ah oo aan cid kale la mid ahayn.",
+        "time": "1–3 toddobaad",
         "items": [
-          "",
-          "",
-          "",
-          ""
+          "Qaybo si gaar ah loo naqshadeeyey ama naqshad gebi ahaanba kuu gaar ah",
+          "Liiska alaabta oo leh shaandheyn",
+          "Qaabka dhaqdhaqaaqa ee aad doorato",
+          "Domain kuu gaar ah"
         ]
       }
     },
     "hero": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
-      "imageAlt": ""
+      "eyebrow": "Xirmooyinka iyo qiimayaasha",
+      "title": "Khidmad dejin oo lagu dhisayo. Qorshe daryeel oo shaqaynaya ku haya.",
+      "lede": "Waxaad hormaris u bixisaa kala bar khidmada dejinta, inta kalena marka website-ku furmo. Laga bilaabo maalinta koowaad, adiga ayaa leh qoraalkaaga iyo domain-kaaga.",
+      "imageAlt": "Gacan is dul saaraysa lebenno dahab ah oo astaan u ah horumarinta website-ka, naqshadeynta, summadeynta, horumarinta gaarka ah iyo kobaca internetka"
     },
     "step1": {
-      "eyebrow": "",
-      "title": ""
+      "eyebrow": "Tallaabada 1 · Khidmada dejinta",
+      "title": "Dooro website-kaaga"
     },
     "extras": {
-      "eyebrow": "",
-      "title": "",
+      "eyebrow": "Ku dar xirmo kasta",
+      "title": "Adeegyo dheeraad ah",
       "items": [
         {
-          "title": "",
-          "text": ""
+          "title": "Google Maps laan kasta",
+          "text": "Google Business Profile oo loo sameeyo goob kasta."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Iimayl xirfadeed",
+          "text": "Cinwaanno iimayl oo ku jira domain-kaaga, sida info@yourcompany.so."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Sawirrada alaabta",
+          "text": "Sawirro cusub oo alaabta ah ama hagaajinta sawirrada aad hore u haysatay."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Tababarka shaqaalaha",
+          "text": "Tababar toos ah oo kooxdaada lagu barayo isticmaalka dashboard-ka."
         }
       ]
     },
     "care": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
+      "eyebrow": "Tallaabada 2 · Qorshaha daryeelka",
+      "title": "Ku hay internetka, ammaan ah, oo casri ah",
+      "lede": "Shaqaalahaagu iyaga ayaa cusboonaysiinaya alaabta, qiimayaasha, laamaha iyo wararka. Isbeddelladaas laguma xisaabiyo tirada wax-ka-beddellada qorshaha.",
       "basic": {
-        "name": "",
+        "name": "Aasaasi",
         "items": [
-          "",
-          "",
-          "",
-          "",
-          ""
+          "Martigelinta website-ka",
+          "Cusboonaysiinta domain-ka",
+          "Shahaadada amniga SSL",
+          "Kaydinta xogta iyo hubinta in website-ku shaqaynayo",
+          "Gelitaanka dashboard-ka"
         ]
       },
       "standard": {
-        "name": "",
+        "name": "Heerka Dhexe",
         "items": [
-          "",
-          "",
-          ""
+          "Dhammaan adeegyada xirmada Aasaasiga ah",
+          "Ilaa {changes} isbeddel oo yaryar bishii",
+          "Warbixinta booqdayaasha bil kasta"
         ]
       },
       "premium": {
-        "name": "",
+        "name": "Heer Sare",
         "items": [
-          "",
-          "",
-          "",
-          ""
+          "Dhammaan adeegyada xirmada Heerka Dhexe",
+          "Taageero isla maalintaas ah",
+          "Hal qayb ama adeeg cusub saddexdii biloodba mar",
+          "Maareynta Google Business Profile"
         ]
       }
     },
     "pay": {
-      "eyebrow": "",
-      "title": "",
+      "eyebrow": "Sida aad u bixinayso",
+      "title": "Bil kasta ama sannad kasta, adigoo adeegsanaya hababka lacag-bixinta aad taqaan",
       "methods": [
-        "",
-        "",
-        ""
+        "EVC Plus",
+        "Golis Sahal",
+        "Xawaalad bangi"
       ],
       "steps": [
         {
-          "title": "",
-          "text": ""
+          "title": "Sannadle: 12 bilood ku bixi qiimaha 10 bilood",
+          "text": "Ganacsiyada badankood halkan waxay doortaan habkan."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Bille: biilka waxaa la soo diraa 1-da bisha",
+          "text": "Waa in lagu bixiyaa 7 maalmood gudahood."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Waad joojin kartaa wakhti kasta adigoo 30 maalmood hore u soo sheegaya",
+          "text": "Waxaan kuu wareejinaynaa dhammaan xogtaada."
         }
       ]
     },
     "domains": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
+      "eyebrow": "Domain-yada",
+      "title": "Cinwaankaaga internetka",
+      "lede": "Domain-yada cusub mar walba magacaaga ayaa lagu diiwaangelinayaa. Waa aqoonsiga ganacsigaaga.",
       "head": [
-        "",
-        "",
-        "",
-        ""
+        "Doorasho",
+        "Tusaale",
+        "Cidda bixisa",
+        "Ku habboon"
       ],
       "rows": [
         [
-          "",
-          "",
-          "",
-          ""
+          "Subdomain bilaash ah",
+          "yourshop.{platformDomain}",
+          "Ku jira xirmada",
+          "Xirmada Bilowga iyo dukaamada yaryar"
         ],
         [
-          "",
-          "",
-          "",
-          ""
+          "Domain-kaaga hadda jira",
+          "yourcompany.com",
+          "Adiga ayaa iska leh; waxaan ku xiriirinaynaa website-kaaga cusub",
+          "Ganacsiyada hore u leh website"
         ],
         [
-          "",
-          "",
-          "",
-          ""
+          "Domain cusub",
+          "hotelname.so",
+          "Adiga ayaa ku bixinaya khidmada dejinta iyo qorshaha daryeelka. .com wuxuu ku kacaa qiyaastii $10–20 sannadkii; .so wuu ka qaalisan yahay",
+          "Xirmooyinka Ganacsi iyo Heer Sare"
         ]
       ]
     },
     "late": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
+      "eyebrow": "Shuruudo cad",
+      "title": "Haddii lacag-bixintu dib u dhacdo",
+      "lede": "Tallaabo kasta ka hor waan ku wargelinaynaa, xogtaadana marnaba ma tirtirayno.",
       "head": [
-        "",
-        ""
+        "Maalmaha dib-u-dhaca",
+        "Waxa dhacaya"
       ],
       "rows": [
         [
-          "",
-          ""
+          "7",
+          "Xusuusin saaxiibtinimo oo WhatsApp ah"
         ],
         [
-          "",
-          ""
+          "30",
+          "Dashboard-ka waa la hakiyey. Website-kaaguse wuu sii shaqaynayaa"
         ],
         [
-          "",
-          ""
+          "60",
+          "Website-ka waa la hakiyey, waxaana lagu muujinayaa bog oranaya “si ku-meel-gaar ah looma heli karo”"
         ],
         [
-          "",
-          ""
+          "Marka lacagta la bixiyo",
+          "Wax walba isla maalintaas ayaa dib loo hawlgelinayaa"
         ]
       ]
     }
   },
   "how": {
     "hero": {
-      "eyebrow": "",
-      "title": "",
-      "lede": ""
+      "eyebrow": "Sida ay u shaqeyso",
+      "title": "Kulanka koowaad ilaa website-ka oo shaqaynaya",
+      "lede": "Website fudud wuxuu shaqayn karaa galab keliya. Haddii la diyaarinayo xog buuxda iyo doorashooyin naqshadeed, waxay qaadan kartaa 1–3 maalmood. Waqtiga intiisa badan wuxuu ku baxaa ururinta sawirradaada iyo qoraalladaada."
     },
     "steps": [
       {
-        "title": "",
-        "text": ""
+        "title": "Kulma oo dooro xirmo",
+        "text": "Waxaan taleefankaaga ku tusaynaa bandhig tijaabo ah, kadibna waxaan isla go'aaminaynaa waxa website-kaagu u baahan yahay. Marka aad heshiiska saxiixdo waxaad helaysaa liiska xogta loo baahan yahay."
       },
       {
-        "title": "",
-        "text": ""
+        "title": "Dooro cinwaankaaga internetka",
+        "text": "Subdomain bilaash ah ama domain kuu gaar ah."
       },
       {
-        "title": "",
-        "text": ""
+        "title": "Wadajir u dooro muuqaalka",
+        "text": "Naqshadda diyaar ah, qaybaha, astaanta, midabbada, faraha qoraalka iyo qaabka dhaqdhaqaaqa, iyadoo si toos ah loo tusayo natiijada."
       },
       {
-        "title": "",
-        "text": ""
+        "title": "Ku dar xogtaadii ugu horreysay",
+        "text": "Alaabta, laamaha iyo qoraalka qaybta Nagu Saabsan."
       },
       {
-        "title": "",
-        "text": ""
+        "title": "Ku xir domain-kaaga",
+        "text": "Amniga HTTPS si toos ah ayuu u hawlgeli doonaa."
       },
       {
-        "title": "",
-        "text": ""
+        "title": "Hel xogta gelitaanka",
+        "text": "Iimayl ama WhatsApp. Waxaad arki kartaa oo keliya ganacsigaaga."
       },
       {
-        "title": "",
-        "text": ""
+        "title": "30 daqiiqo oo tababar shaqaalaha ah, kadibna website-ka fur",
+        "text": "Kooxdaadu waxay website-ka cusboonaysiin kartaa laga bilaabo maalinta koowaad."
       }
     ],
     "dash": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
-      "business": "",
+      "eyebrow": "Dashboard-kaaga",
+      "title": "Shaqaalahaagu website-ka ayay cusboonaysiinayaan. Naqshadduna waa ammaan.",
+      "lede": "Soo gal oo ku beddel alaabta, laamaha iyo wararka foomam fudud. Wax kasta oo kooxdaadu samayso ma dhaawici karaan qaab-dhismeedka naqshadda.",
+      "business": "[Ganacsigaaga]",
       "menu": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Alaabo",
+        "Laamaha",
+        "Bahwadaagta iyo mashaariicda",
+        "Wararka iyo sawirro",
+        "Bogag",
+        "Codsiyada",
+        "Tirakoob",
+        "Dejinta"
       ],
-      "products": "",
-      "rowName": "",
-      "rowMeta": "",
-      "onSale": "",
-      "inStock": "",
-      "featured": "",
-      "example": "",
+      "products": "Alaabo",
+      "rowName": "[Magaca alaabta]",
+      "rowMeta": "[Cabbirka] · [Qiimaha]",
+      "onSale": "Qiimo-dhimis ku jira",
+      "inStock": "Kaydka ku jira",
+      "featured": "La soo bandhigay",
+      "example": "Shaashad tusaale ah oo leh xog tusaale ah",
       "features": [
         {
-          "title": "",
-          "text": ""
+          "title": "Alaabo",
+          "text": "Qaybaha, shaandheeyeyaasha, qiimayaasha, qiimayaasha qiimo-dhimista, sawirrada iyo calaamadaha kaydka iyo alaabta la soo bandhigay."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Laamaha",
+          "text": "Cinwaanka, taleefanka, iimaylka, goobta khariidadda iyo saacadaha. Bogga Xiriirka si toos ah ayuu xogtan uga buuxsamayaa."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Codsiyada",
+          "text": "Farriimaha foomka xiriirka oo loo gudbinayo WhatsApp ama iimayl."
         },
         {
-          "title": "",
-          "text": ""
+          "title": "Tirakoob",
+          "text": "Booqdayaasha, alaabta ugu caansan iyo inta jeer ee la taabto “Ka dalbo WhatsApp”."
         }
       ]
     },
     "roles": {
-      "eyebrow": "",
-      "title": "",
+      "eyebrow": "Doorarka kooxda",
+      "title": "Qof kasta sii oggolaanshaha ku habboon",
       "head": [
-        "",
-        ""
+        "Door",
+        "Waxa uu qaban karo"
       ],
       "rows": [
         [
-          "",
-          ""
+          "Milkiile",
+          "Wax kasta oo website-kaaga ah, oo ay ku jirto casuumidda shaqaalaha"
         ],
         [
-          "",
-          ""
+          "Maamule",
+          "Alaabta, laamaha iyo codsiyada"
         ],
         [
-          "",
-          ""
+          "Tafatire",
+          "Wararka iyo sawirrada oo keliya"
         ]
       ],
-      "note": ""
+      "note": "Xog kasta waxay leedahay hal ganacsi, taasna waa la hubiyaa mar kasta oo codsi yimaado. Ganacsi kale ma arki karo xogtaada."
     },
     "checklist": {
-      "eyebrow": "",
-      "title": "",
+      "eyebrow": "Waxa aan kaa rabno",
+      "title": "Liiska xogtaada",
       "items": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Astaanta ganacsiga",
+        "Sawirrada alaabta ama adeegyada",
+        "Magacyada iyo qiimayaasha alaabta",
+        "Cinwaanka iyo taleefanka laan kasta",
+        "Saacadaha shaqada",
+        "Qoraalka qaybta Nagu Saabsan",
+        "Qoraalka rasmiga ah ee magaca ganacsigaaga",
+        "Lambarka WhatsApp-ka"
       ]
     }
   },
   "templates": {
     "hero": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
-      "sampleTag": "",
+      "eyebrow": "Naqshadaha tusaalaha iyo naqshadeynta",
+      "title": "Website-kaagu lama mid noqon doono kan ganacsiga deriskaaga",
+      "lede": "Website kasta waxaa laga dhisaa qaybo aad adigu doorato oo habayso. Shan qaab oo qaybta hore ah, afar qaab oo kaarar ah iyo saddex qaab oo tirakoob ah, marka lagu daro faraha qoraalka iyo midabbadaada, waxay kuu suuragelinayaan boqollaal isku-dar ah.",
+      "sampleTag": "Naqshad tusaale ah",
       "slides": [
         {
-          "trade": "",
-          "alt": ""
+          "trade": "Makhaayad",
+          "alt": "Naqshad website makhaayad oo ka muuqata daaqad browser ah, agteedana yaallaan makhaayad yar, saxan cunto iyo koofiyadda cunto-kariyaha"
         },
         {
-          "trade": "",
-          "alt": ""
+          "trade": "Ganacsi",
+          "alt": "Naqshad website shirkad ganacsi oo ka muuqata daaqad browser ah, agteedana yaallaan bakhaar, quful iyo jawaano bur iyo sonkor ah"
         },
         {
-          "trade": "",
-          "alt": ""
+          "trade": "Hoteel",
+          "alt": "Naqshad website hoteel oo ka muuqata daaqad browser ah, agteedana yaallaan dhisme hoteel yar, furaha qol iyo shandad"
         },
         {
-          "trade": "",
-          "alt": ""
+          "trade": "Rug caafimaad",
+          "alt": "Naqshad website rug caafimaad oo ka muuqata daaqad browser ah, agteedana yaallaan dhisme rug caafimaad, qalabka dhageysiga wadnaha iyo ambalaas"
         }
       ]
     },
     "trades": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
-      "tabsLabel": "",
-      "sampleTag": "",
-      "sampleNote": "",
-      "visit": "",
-      "visitNote": "",
-      "start": "",
-      "noSample": "",
-      "noSampleText": "",
-      "picAlt": "",
+      "eyebrow": "Naqshado ku salaysan nooca ganacsiga",
+      "title": "Eeg website tusaale dhab ah oo ganacsigaaga ku habboon",
+      "lede": "Naqshad kasta waa website shaqaynaya. Eeg sawirrada ama fur website-ka tusaalaha ah oo dhex mushaax, sida ay macaamiishaadu samayn lahaayeen.",
+      "tabsLabel": "Dooro nooca ganacsiga",
+      "sampleTag": "Website tusaale ah",
+      "sampleNote": "Website tusaale ah oo Bari Web u dhisay si uu kuu tuso naqshaddan.",
+      "visit": "Booqo website-ka tusaalaha ah",
+      "visitNote": "Wuxuu ka furmayaa tab cusub",
+      "start": "Ku bilow naqshaddan",
+      "noSample": "Website-ka tusaalaha ah dhowaan ayuu imanayaa",
+      "noSampleText": "Nala soo xiriir, waxaan WhatsApp kuugu tusaynaa shaqooyin la mid ah.",
+      "picAlt": "Website tusaale ah oo {name} ah oo ku jira {device}",
       "devices": {
-        "desktop": "",
-        "tablet": "",
-        "phone": ""
+        "desktop": "laptop",
+        "tablet": "tablet",
+        "phone": "taleefan"
       },
       "items": {
         "trading": {
-          "tab": "",
-          "name": "",
-          "title": "",
-          "text": "",
+          "tab": "Ganacsi",
+          "name": "Shirkad Ganacsi",
+          "title": "Shirkad ganacsi",
+          "text": "Loogu talagalay soo-dejiyeyaasha, jumladleyda iyo qaybiyeyaasha leh qaybo ganacsi oo kala duwan.",
           "features": [
-            "",
-            "",
-            "",
-            "",
-            ""
+            "Qaybaha ganacsiga",
+            "Alaabo leh shaandheyn",
+            "Laamaha",
+            "Bahwadaagta",
+            "Iibka WhatsApp"
           ]
         },
         "hotel": {
-          "tab": "",
-          "name": "",
-          "title": "",
-          "text": "",
+          "tab": "Hoteel",
+          "name": "Mire Plaza",
+          "title": "Hoteel",
+          "text": "Loogu talagalay hoteellada iyo guryaha martida ee doonaya in martidu horay u sii ballansato.",
           "features": [
-            "",
-            "",
-            "",
-            ""
+            "Qolal",
+            "Qiimaha habeenkii",
+            "Adeegyada iyo qalabka",
+            "Ku ballanso WhatsApp"
           ]
         },
         "shop": {
-          "tab": "",
-          "name": "",
-          "title": "",
-          "text": "",
+          "tab": "Dukaan",
+          "name": "Carwo",
+          "title": "Dukaan",
+          "text": "Loogu talagalay dukaamada iibiya alaabo, dalabkana ku qaata WhatsApp.",
           "features": [
-            "",
-            "",
-            "",
-            ""
+            "Products with prices",
+            "Ururinta alaabta",
+            "Buugga muuqaallada alaabta",
+            "Ka dalbo WhatsApp"
           ]
         },
         "clinic": {
-          "tab": "",
+          "tab": "Rug caafimaad",
           "name": "",
-          "title": "",
-          "text": "",
+          "title": "Rug caafimaad",
+          "text": "Loogu talagalay rugaha caafimaadka, isbitaallada iyo farmashiyeyaasha.",
           "features": [
-            "",
-            "",
-            "",
-            ""
+            "Dhakhaatiir",
+            "Adeegyo",
+            "Saacadaha shaqada",
+            "Ballamo"
           ]
         },
         "school": {
-          "tab": "",
+          "tab": "Iskuul",
           "name": "",
-          "title": "",
-          "text": "",
+          "title": "Iskuul",
+          "text": "Loogu talagalay iskuullada iyo xarumaha tababarka.",
           "features": [
-            "",
-            "",
-            "",
-            ""
+            "Koorsooyin",
+            "Khidmadaha",
+            "Shaqaalaha",
+            "Diiwaangelinta ardayda"
           ]
         }
       }
     },
     "mix": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
+      "eyebrow": "Isku dar oo is waafaji",
+      "title": "Tijaabi: dhis website tusaale ah",
+      "lede": "Dooro nooca qayb kasta, midab iyo qaabka dhaqdhaqaaqa. Muuqaalka tijaabadu wuu is beddelayaa markaad doorasho samayso. Website-kaaga dhabta ah sidaas oo kale ayaa loo dhisayaa, iyadoo la adeegsanayo sawirradaada, qoraalladaada iyo midabbadaada.",
       "groups": {
-        "hero": "",
-        "cards": "",
-        "stats": "",
-        "colour": "",
-        "motion": ""
+        "hero": "Qaybta Hore",
+        "cards": "Kaararka alaabta",
+        "stats": "Tirakoob",
+        "colour": "Midab",
+        "motion": "Dhaqdhaqaaq"
       },
       "options": {
         "hero": [
-          "",
-          "",
-          "",
-          "",
-          ""
+          "Sawir buuxa",
+          "Qoraal iyo sawir kala qaybsan",
+          "Cinwaan weyn",
+          "Muuqaal",
+          "Sawirro is beddelaya"
         ],
         "cards": [
-          "",
-          "",
-          "",
-          ""
+          "Sawir kore",
+          "Sawir dhinac yaal",
+          "Liis kooban",
+          "Bandhig weyn"
         ],
         "stats": [
-          "",
-          "",
-          ""
+          "Sanduuqyo tirooyin ah",
+          "Xariiq jiif ah",
+          "Tirooyin dhaqaaqaya"
         ]
       },
       "colours": [
-        "",
-        "",
-        "",
-        ""
+        "Buluugga dekedda",
+        "Cagaar caleen",
+        "Casaan dhoobo",
+        "Buluug-guduudka habeenkii"
       ],
       "motion": [
         {
-          "key": "",
-          "title": "",
-          "text": ""
+          "key": "calm",
+          "title": "Deggan",
+          "text": "Isbeddello muuqaal oo tartiib ah. Ku habboon rugaha caafimaadka iyo xafiisyada sharciga."
         },
         {
-          "key": "",
-          "title": "",
-          "text": ""
+          "key": "lively",
+          "title": "Firfircoon",
+          "text": "Qaybo simbiriirixanaya, xarig dhaqaaqaya iyo calaamado sabbaynaya."
         },
         {
-          "key": "",
-          "title": "",
-          "text": ""
+          "key": "bold",
+          "title": "Firfircoon oo muuqda",
+          "text": "Dhaqdhaqaaqyo waaweyn iyo tirooyin is beddelaya."
         },
         {
-          "key": "",
-          "title": "",
-          "text": ""
+          "key": "none",
+          "title": "Maya",
+          "text": "Dhaqdhaqaaq ma jiro. Ku habboon taleefannada aadka u duugga ah."
         }
       ],
-      "motionNote": "",
-      "reducedNote": "",
-      "count": "",
-      "also": "",
+      "motionNote": "Qaab kasta wuxuu adeegsadaa saameyn fudud oo si dhakhso ah uga shaqaysa taleefannada awoodda yar, waana la daminayaa haddii booqdaha taleefankiisu codsado dhaqdhaqaaq yar.",
+      "reducedNote": "Taleefankaagu wuxuu codsanayaa dhaqdhaqaaq yar, sidaas darteed muuqaalku ma dhaqaaqayo.",
+      "count": "{count} isku-dar oo ka imanaya shantan doorasho oo keliya.",
+      "also": "Waxyaabo kale oo la dooran karo",
       "more": [
         {
-          "name": "",
+          "name": "Qaybaha ganacsiga",
           "versions": [
-            "",
-            "",
-            ""
+            "Kaarar isku xiran",
+            "Sawirro dhaadheer",
+            "Liis astaamo leh"
           ]
         },
         {
-          "name": "",
+          "name": "Hagidda bogga",
           "versions": [
-            "",
-            "",
-            ""
+            "Bar sare",
+            "Astaan dhexda taalla",
+            "Liis dhinac ah oo taleefanka ka muuqda"
           ]
         }
       ],
-      "sampleTag": "",
-      "sampleLabel": "",
-      "followNote": "",
+      "sampleTag": "Naqshad tusaale ah",
+      "sampleLabel": "Muuqaalka website tusaale ah oo ah {trade}",
+      "followNote": "Muuqaalku wuxuu raacayaa nooca ganacsiga aad kor ka dooratay.",
       "samples": {
         "trading": {
-          "name": "",
+          "name": "[Shirkad ganacsi tusaale ah]",
           "nav": [
-            "",
-            ""
+            "Alaabo",
+            "Laamaha"
           ],
-          "title": "",
-          "line": "",
-          "headline": "",
-          "cta": "",
-          "badge": "",
+          "title": "Ganacsi jumlo oo ka yimaada dekedda Boosaaso",
+          "line": "Cunto, agabka dhismaha iyo waxyaabo kale",
+          "headline": "Alaab tayo leh oo laguu keenayo",
+          "cta": "Iibka WhatsApp",
+          "badge": "Alaab cusub",
           "items": [
-            "",
-            "",
-            ""
+            "Bariis iyo baasto",
+            "Sibidh",
+            "Saliidda matoorka"
           ],
-          "price": "",
+          "price": "$[qiimaha]",
           "stats": [
             {
-              "value": "",
-              "label": ""
+              "value": "[5]",
+              "label": "qaybo ganacsi"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[3]",
+              "label": "laamood"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[20]",
+              "label": "sano oo ganacsi ah"
             }
           ]
         },
         "hotel": {
-          "name": "",
+          "name": "[Hoteel tusaale ah]",
           "nav": [
-            "",
-            ""
+            "Qolal",
+            "Xiriir"
           ],
-          "title": "",
-          "line": "",
-          "headline": "",
-          "cta": "",
-          "badge": "",
+          "title": "Joogitaan deggan oo u dhow dekedda Boosaaso",
+          "line": "Qolal laga bilaabo $[qiimaha] habeenkii",
+          "headline": "Si raaxo leh ugu seexo dekedda agteeda",
+          "cta": "Ku ballanso WhatsApp",
+          "badge": "Wi-Fi bilaash ah",
           "items": [
-            "",
-            "",
-            ""
+            "Qol hal qof ah",
+            "Qol laba qof ah",
+            "Qol qoys"
           ],
-          "price": "",
+          "price": "$[qiimaha]",
           "stats": [
             {
-              "value": "",
-              "label": ""
+              "value": "[24]",
+              "label": "qolal"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[10]",
+              "label": "sano oo furnaa"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[4.8]",
+              "label": "qiimeynta martida"
             }
           ]
         },
         "shop": {
-          "name": "",
+          "name": "[Dukaan tusaale ah]",
           "nav": [
-            "",
-            ""
+            "Dukaan",
+            "Buugga muuqaallada alaabta"
           ],
-          "title": "",
-          "line": "",
-          "headline": "",
-          "cta": "",
-          "badge": "",
+          "title": "Alaab cusub ayaa timid",
+          "line": "WhatsApp ka dalbo, dukaanka ka qaado",
+          "headline": "Xiro oo muuji qaabkaaga",
+          "cta": "Ka dalbo WhatsApp",
+          "badge": "Cusub",
           "items": [
-            "",
-            "",
-            ""
+            "Funaanad ciyaareed",
+            "Jaakad",
+            "Kabo isboorti"
           ],
-          "price": "",
+          "price": "$[qiimaha]",
           "stats": [
             {
-              "value": "",
-              "label": ""
+              "value": "[120]",
+              "label": "alaab"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[2]",
+              "label": "dukaamo"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[4.9]",
+              "label": "qiimeyn"
             }
           ]
         },
         "clinic": {
-          "name": "",
+          "name": "[Rug caafimaad tusaale ah]",
           "nav": [
-            "",
-            ""
+            "Dhakhaatiir",
+            "Adeegyo"
           ],
-          "title": "",
-          "line": "",
-          "headline": "",
-          "cta": "",
-          "badge": "",
+          "title": "Daryeel caafimaad oo lagu kalsoonaan karo Qardho",
+          "line": "Furan [8:00–20:00], maalin kasta",
+          "headline": "Hal farriin ku qabso booqasho",
+          "cta": "Ku ballanso WhatsApp",
+          "badge": "Maanta furan",
           "items": [
-            "",
-            "",
-            ""
+            "Baaritaan guud",
+            "Ilkaha",
+            "Baaritaanno shaybaar"
           ],
-          "price": "",
+          "price": "$[qiimaha]",
           "stats": [
             {
-              "value": "",
-              "label": ""
+              "value": "[6]",
+              "label": "dhakhaatiir"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[12]",
+              "label": "adeegyo"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[15]",
+              "label": "sano oo furnaa"
             }
           ]
         },
         "school": {
-          "name": "",
+          "name": "[Iskuul tusaale ah]",
           "nav": [
-            "",
-            ""
+            "Koorsooyin",
+            "Diiwaangelinta ardayda"
           ],
-          "title": "",
-          "line": "",
-          "headline": "",
-          "cta": "",
-          "badge": "",
+          "title": "Ku baro Af-Soomaali iyo Ingiriisi",
+          "line": "Diiwaangelintu way furan tahay [2027]",
+          "headline": "Mustaqbalkaagu halkan ayuu ka bilaabmaa",
+          "cta": "Weydii WhatsApp",
+          "badge": "Hadda isdiiwaangeli",
           "items": [
-            "",
-            "",
-            ""
+            "Dugsiga hoose",
+            "Dugsiga sare",
+            "Koorso Ingiriisi"
           ],
-          "price": "",
+          "price": "$[khidmad]",
           "stats": [
             {
-              "value": "",
-              "label": ""
+              "value": "[400]",
+              "label": "arday"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[25]",
+              "label": "macallimiin"
             },
             {
-              "value": "",
-              "label": ""
+              "value": "[10]",
+              "label": "sano oo furnaa"
             }
           ]
         }
       }
     },
     "cta": {
-      "quote": "",
-      "button": ""
+      "quote": "Ma u baahan tahay wax aan ku jirin naqshadaha diyaarka ah, sida jadwal ballansasho? Waxaan kuugu dhisaynaa xirmada Heer Sare.",
+      "button": "Weydii xirmada Heer Sare"
     }
   },
   "about": {
     "hero": {
-      "eyebrow": "",
-      "title": "",
-      "lede": "",
-      "imageAlt": ""
+      "eyebrow": "Ku saabsan Bari Web",
+      "title": "Shirkad web oo ka timid gobolka Bari, una adeegta gobolka Bari",
+      "lede": "Ganacsiyada badankood ee Boosaaso, Qardho iyo magaalooyinka u dhow ma laha website, ama website-koodu waa duugoobay. Waxaan dhisnaa website-yo casri ah oo Google ka muuqda, kalsoonina ka kasbada macaamiisha dibadda.",
+      "imageAlt": "Muuqaallo koox is gacan qaadaysa qorrax-dhaca, meel sare oo ka sarraysa magaalo habeenkii ah, iyadoo BARI WEB cirka ku qoran yahay"
     },
     "story": {
-      "eyebrow": "",
-      "title": "",
-      "library": ""
+      "eyebrow": "Sheekadeenna",
+      "title": "Sababta aan u bilownay",
+      "library": "Waxaan ku bilownaa hal ganacsi markiiba, website kasta oo aan dhisnana wuxuu ku kordhiyaa maktabad qaybo diyaarsan: qaybaha hore, kaararka alaabta, liisaska laamaha iyo badhamada WhatsApp. Taasi waxay ka dhigaysaa website kasta oo cusub mid ka dhakhso badan kii ka horreeyay, waxayna ugu dambayn isu beddelaysaa hal madal oo ganacsi kastaa ku maamulo website-kiisa."
     },
     "promise": {
-      "eyebrow": "",
+      "eyebrow": "Waxa aan ballanqaadno",
       "items": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Laga bilaabo maalinta koowaad adiga ayaa leh domain-kaaga iyo xogtaada",
+        "Xogtaada marnaba ma tirtirayno",
+        "Heshiis cad oo hal bog ah",
+        "Taageero fool-ka-fool ah, ma aha iimayl oo keliya",
+        "Website-yo loogu talagalay inay si dhakhso ah ugu furmaan internetka taleefanka"
       ]
     },
     "team": {
-      "eyebrow": "",
-      "title": ""
+      "eyebrow": "Kooxda",
+      "title": "Dadka aad la kulmi doonto"
     }
   },
   "contact": {
     "hero": {
-      "eyebrow": "",
-      "title": "",
-      "lede": ""
+      "eyebrow": "Bilow",
+      "title": "Aan ka wada hadalno website-kaaga",
+      "lede": "Noo sheeg ganacsigaaga. Waxaan kuugu jawaabi doonnaa WhatsApp, waxaanan kuu qabanqaabin doonnaa bandhig tijaabo ah oo bilaash ah oo taleefankaaga ah."
     },
     "labels": {
-      "whatsapp": "",
-      "email": "",
-      "office": "",
-      "hours": ""
+      "whatsapp": "WhatsApp",
+      "email": "Iimayl",
+      "office": "Xafiis",
+      "hours": "Saacadaha"
     },
     "form": {
-      "name": "",
-      "business": "",
-      "type": "",
+      "name": "Magacaaga",
+      "business": "Magaca ganacsiga",
+      "type": "Nooca ganacsiga",
       "types": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Ganacsi ama soo-dejin",
+        "Hoteel ama guri marti",
+        "Rug caafimaad, isbitaal ama farmashiye",
+        "Iskuul ama xarun tababar",
+        "Maraakiib ama saadka",
+        "Dhoofiye",
+        "Dhismaha ama sahayda",
+        "Makhaayad, hanti ma-guurto ah ama kirada baabuurta",
+        "Mid kale"
       ],
-      "city": "",
-      "cityPlaceholder": "",
-      "whatsapp": "",
-      "package": "",
-      "notSure": "",
-      "message": "",
-      "messagePlaceholder": "",
-      "submit": "",
-      "sentNote": "",
-      "noNumber": "",
-      "required": "",
-      "intro": "",
-      "template": ""
+      "city": "Magaalada",
+      "cityPlaceholder": "Boosaaso, Qardho…",
+      "whatsapp": "Lambarka WhatsApp-ka",
+      "package": "Xirmada aad xiisaynayso",
+      "notSure": "Weli ma hubo",
+      "message": "Wax kale ma jiraan?",
+      "messagePlaceholder": "Hadda website ma leedahay? Maxaad doonaysaa inuu kuu qabto?",
+      "submit": "Ku dir WhatsApp",
+      "sentNote": "WhatsApp waa inuu furmaa iyadoo farriintaadu diyaar u tahay dirista. Haddii uusan furmin, lambarka halkan ku qoran farriin noogu soo dir.",
+      "noNumber": "Lambarka WhatsApp-ka weli lama dejin, sidaas darteed foomkani waxba ma diri karo.",
+      "required": "Fadlan buuxi magacaaga, magaca ganacsigaaga iyo lambarka WhatsApp-ka.",
+      "intro": "Salaan Bari Web, waxaan jeclaan lahaa website.",
+      "template": "Template"
     },
     "faq": {
-      "eyebrow": "",
-      "title": ""
+      "eyebrow": "Su'aalo",
+      "title": "Su'aalaha ay milkiilayaashu na weydiiyaan"
     }
   },
   "footer": {
-    "about": "",
-    "site": "",
-    "contact": "",
-    "rights": "",
-    "payments": ""
+    "about": "Website-yo ku qoran Af-Soomaali iyo Ingiriisi oo loogu talagalay ganacsiyada Boosaaso, Qardho iyo magaalooyinka u dhow.",
+    "site": "Website",
+    "contact": "Xiriir",
+    "rights": "Bari Web",
+    "payments": "Lacagta waxaa lagu bixin karaa EVC Plus · Golis Sahal · xawaalad bangi"
   },
   "notFound": {
-    "title": "",
-    "text": "",
-    "home": ""
+    "title": "Bogga lama helin",
+    "text": "Boggan ma jiro.",
+    "home": "Ku noqo bogga hore"
   }
 }
