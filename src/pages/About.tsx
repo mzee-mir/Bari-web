@@ -38,10 +38,11 @@ export default function AboutPage() {
             {people.map((m, i) => (
               <div key={m?.name ?? i} className="lift grid h-full content-start gap-2.5 rounded-[var(--radius)] border bg-background p-6">
                 {m?.photo
-                  ? <img src={`${m.photo}?w=600&h=600&fit=crop&auto=format`} alt={m.name} width={600} height={600} loading="lazy" className="aspect-square w-full rounded-xl object-cover" />
+                  ? <img src={`${m.photo}?w=600&h=600&fit=crop&auto=format${m.focus ? `&crop=focalpoint&fp-x=${m.focus.x.toFixed(3)}&fp-y=${m.focus.y.toFixed(3)}` : ""}`} alt={m.name} width={600} height={600} loading="lazy" className="aspect-square w-full rounded-xl object-cover" />
                   : <div className="aspect-square max-w-full rounded-xl bg-resin-soft" aria-hidden />}
                 <h3 className="text-[1.2rem] font-bold">{m ? m.name : <Ph>[NAME]</Ph>}</h3>
                 <p className="text-muted-foreground">{m ? pick(m.role, lang) : <Ph>[ROLE]</Ph>}</p>
+                {m && pick(m.bio, lang) ? <p className="text-[.95rem]">{pick(m.bio, lang)}</p> : null}
               </div>
             ))}
           </RisingGrid>

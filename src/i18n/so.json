@@ -4,10 +4,10 @@
     "description": "Fast, mobile-first websites in Somali and English for businesses in Bosaso, Qardho and nearby cities."
   },
   "nav": {
-    "home": "Bogga Hore",
-    "packages": "Xirmooyinka",
+    "home": "guriga",
+    "packages": "Adeegyoh",
     "howItWorks": "Sida ay u shaqeyso",
-    "templates": "Naqshadaha Tusaalaha",
+    "templates": "Naqshadaha",
     "about": "Nagu Saabsan",
     "contact": "Xiriir",
     "getStarted": "Bilow",
@@ -20,14 +20,14 @@
   "common": {
     "whatsapp": "WhatsApp",
     "chatOnWhatsapp": "Nagala hadal WhatsApp",
-    "talkOnWhatsapp": "Nagula soo xiriir WhatsApp",
-    "seePackages": "Eeg xirmooyinka",
+    "talkOnWhatsapp": "Nagala soo xiriir WhatsApp",
+    "seePackages": "Eeg Adeegyada",
     "sampleDesign": "Naqshad tusaale ah",
     "readyIn": "Diyaar ku ah:",
     "oneTime": "hal mar, 50% hormaris",
     "perMonth": "/ bishii",
     "recommended": "Lagu taliyey",
-    "mostChosen": "Kan ugu la dookha badan",
+    "mostChosen": "dookha ugu badan",
     "choose": "Dooro {name}"
   },
   "home": {
@@ -35,7 +35,7 @@
       "eyebrow": "Website-yo loogu talagalay ganacsiyada gobolka Bari",
       "titleA": "Google ha lagaa helo.",
       "titleB": "Dalabaadka ku qaado WhatsApp.",
-      "lede": "Website-yo degdeg ah oo marka hore loogu talagalay taleefannada, kuna qoran Af-Soomaali iyo Ingiriisi, kuwaas oo loogu talagalay dukaamada, hoteellada, rugaha caafimaadka, iskuullada iyo ganacsatada. Waxaad bixisaa khidmad dejin oo hal mar ah, kadibna qorshe daryeel oo website-kaaga ku haya khadka, ammaan ah, isla markaana casri ah.",
+      "lede": "Website-yo fudud isticmaalikiisa oo marka hore loogu talagalay taleefannada, kuna qoran Af-Soomaali iyo Ingiriis, kuwaas oo loogu talagalay dukaamada, hoteellada, rugaha caafimaadka, iskuullada iyo ganacsatada. Waxaad bixisaa khidmad dejin oo hal mar ah, kadibna qorshe daryeel oo website-kaaga ku haya khadka, ammaan ah, isla markaana casri ah.",
       "cities": [
         "Boosaaso",
         "Qardho",
@@ -575,7 +575,7 @@
       "tabsLabel": "Dooro nooca ganacsiga",
       "sampleTag": "Website tusaale ah",
       "sampleNote": "Website tusaale ah oo Bari Web u dhisay si uu kuu tuso naqshaddan.",
-      "visit": "Booqo website-ka tusaalaha ah",
+      "visit": "Booqo website-ka",
       "visitNote": "Wuxuu ka furmayaa tab cusub",
       "start": "Ku bilow naqshaddan",
       "noSample": "Website-ka tusaalaha ah dhowaan ayuu imanayaa",

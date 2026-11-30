@@ -1,4 +1,4 @@
-import { fmt, useI18n } from "@/i18n"
+import { fmt, own, ownList, useI18n } from "@/i18n"
 import { useSiteContent } from "@/content/SiteContent"
 import type { CareKey } from "@/content/types"
 import { motion, useReducedMotion } from "motion/react"
@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils"
 const CARE: CareKey[] = ["basic", "standard", "premium"]
 
 export default function PackagesPage() {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
   const { carePlans, extras, settings } = useSiteContent()
   const P = t.packages
   const changes = settings.standardChanges ?? "[X]"
@@ -49,8 +49,9 @@ export default function PackagesPage() {
           <SectionHead eyebrow={P.care.eyebrow} title={P.care.title} lede={P.care.lede} />
           <Stagger className="grid gap-5 min-[561px]:grid-cols-2 min-[881px]:grid-cols-3" gap={0.12}>
             {CARE.map((k) => {
-              const plan = P.care[k]
               const data = carePlans[k]
+              // Card text from Sanity where filled in, otherwise built-in ({changes} works in both)
+              const plan = { name: own(data.name, lang, P.care[k].name), items: ownList(data.items, lang, P.care[k].items) }
               return (
                 <StaggerItem key={k} className={cn("lift relative grid h-full content-start gap-2.5 rounded-[var(--radius)] border bg-card p-6", data.mostChosen && "glow border-2 border-resin")}>
                   {data.mostChosen ? <span className="absolute -top-3 left-6 rounded-full bg-resin px-2.5 py-1 font-mono text-[.72rem] font-bold tracking-[.06em] text-resin-ink uppercase">{t.common.mostChosen}</span> : null}

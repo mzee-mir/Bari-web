@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react"
 import { useSearchParams } from "react-router"
-import { pick, useI18n } from "@/i18n"
+import { own, pick, useI18n } from "@/i18n"
 import { useSiteContent } from "@/content/SiteContent"
 import type { PackageKey } from "@/content/types"
 import { waLink } from "@/lib/whatsapp"
@@ -22,7 +22,8 @@ function Field({ id, label, children }: { id: string; label: string; children: R
 
 export default function ContactPage() {
   const { t, lang } = useI18n()
-  const { settings, faqs } = useSiteContent()
+  const { settings, faqs, packages } = useSiteContent()
+  const pkgLabel = (k: PackageKey) => own(packages[k].name, lang, t.packages.list[k].name)
   const C = t.contact
   const F = C.form
   const [params] = useSearchParams()
@@ -39,7 +40,7 @@ export default function ContactPage() {
     const data = new FormData(e.currentTarget)
     const get = (k: string) => String(data.get(k) ?? "").trim()
     if (!get("name") || !get("business") || !get("whatsapp")) { setStatus("invalid"); return }
-    const pkgName = pkg === "unsure" ? F.notSure : t.packages.list[pkg as PackageKey].name
+    const pkgName = pkg === "unsure" ? F.notSure : pkgLabel(pkg as PackageKey)
     // The enquiry goes out as a WhatsApp message to the business number, in the visitor's language.
     const text = [
       F.intro,
@@ -98,7 +99,7 @@ export default function ContactPage() {
                   <SelectTrigger id="f-pkg" className="h-12 w-full"><SelectValue /></SelectTrigger>
                   <SelectContent>
                     <SelectItem value="unsure">{F.notSure}</SelectItem>
-                    {PACKAGE_KEYS.map((k) => <SelectItem key={k} value={k}>{t.packages.list[k].name}</SelectItem>)}
+                    {PACKAGE_KEYS.map((k) => <SelectItem key={k} value={k}>{pkgLabel(k)}</SelectItem>)}
                   </SelectContent>
                 </Select>
               </Field>

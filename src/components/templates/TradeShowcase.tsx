@@ -2,24 +2,37 @@ import { useEffect, useRef, type KeyboardEvent } from "react"
 import { Link } from "react-router"
 import { ArrowUpRight } from "lucide-react"
 import { AnimatePresence, motion, useReducedMotion } from "motion/react"
-import { fmt, useI18n } from "@/i18n"
+import { fmt, own, ownList, useI18n } from "@/i18n"
+import { useSiteContent } from "@/content/SiteContent"
+import type { SampleSite } from "@/content/types"
+import { sizedImage } from "@/lib/images"
 import { Button } from "@/components/ui/button"
 import { Ph, Ticks } from "@/components/shared/bits"
 import { cn } from "@/lib/utils"
-import { SAMPLE_SITES, TRADE_KEYS, type TradeKey } from "./trades"
+import { TRADE_KEYS, type TradeKey } from "./trades"
 
 /**
  * Trade tabs on the Templates page. Each tab shows the sample site for that trade on a laptop,
  * tablet and phone, what the template includes, a link to the live sample and a start button.
  */
 export function TradeShowcase({ trade, onTrade }: { trade: TradeKey; onTrade: (k: TradeKey) => void }) {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
+  const { samples } = useSiteContent()
   const T = t.templates.trades
   const reduce = useReducedMotion()
   const tabs = useRef<(HTMLButtonElement | null)[]>([])
   const list = useRef<HTMLDivElement>(null)
-  const it = T.items[trade]
-  const url = SAMPLE_SITES[trade]
+  // Sample from Sanity ("Template samples") where filled in, otherwise the built-in sample and text
+  const sample = samples[trade]
+  const builtIn = T.items[trade]
+  const it = {
+    name: sample?.name || builtIn.name,
+    title: own(sample?.title, lang, builtIn.title),
+    text: own(sample?.text, lang, builtIn.text),
+    features: ownList(sample?.features, lang, builtIn.features),
+  }
+  const url = sample?.url ?? null
+  const shots = sample?.shots.desktop ? sample.shots : null
 
   // On phones the tab row scrolls sideways: keep the chosen tab fully in view (sideways only, never the page)
   useEffect(() => {
@@ -77,10 +90,10 @@ export function TradeShowcase({ trade, onTrade }: { trade: TradeKey; onTrade: (k
         transition={{ duration: 0.28, ease: "easeOut" }}
         className="grid items-center gap-8 min-[881px]:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] min-[881px]:gap-12"
       >
-        {url ? <Devices trade={trade} name={it.name} /> : <NoSample />}
+        {shots ? <Devices shots={shots} name={it.name} /> : <NoSample />}
 
         <div className="grid content-start gap-4">
-          <span className="eyebrow">{url ? `${T.sampleTag} · ${it.name}` : T.noSample}</span>
+          <span className="eyebrow">{url || shots ? `${T.sampleTag} · ${it.name}` : T.noSample}</span>
           <h3 className="text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold">{it.title}</h3>
           <p className="text-muted-foreground">{it.text}</p>
           <Ticks items={it.features} reveal />
@@ -94,7 +107,7 @@ export function TradeShowcase({ trade, onTrade }: { trade: TradeKey; onTrade: (k
             ) : null}
             <Button asChild size="xl"><Link to={`/contact?template=${trade}`}>{T.start}</Link></Button>
           </div>
-          <p className="text-[.85rem] text-muted-foreground">{url ? T.sampleNote : T.noSampleText}</p>
+          <p className="text-[.85rem] text-muted-foreground">{url || shots ? T.sampleNote : T.noSampleText}</p>
         </div>
       </motion.div>
       </AnimatePresence>
@@ -104,11 +117,12 @@ export function TradeShowcase({ trade, onTrade }: { trade: TradeKey; onTrade: (k
 }
 
 /** Laptop, tablet and phone frames holding the sample site's screenshots. */
-function Devices({ trade, name }: { trade: TradeKey; name: string }) {
+function Devices({ shots, name }: { shots: SampleSite["shots"]; name: string }) {
   const { t } = useI18n()
   const T = t.templates.trades
   const alt = (d: keyof typeof T.devices) => fmt(T.picAlt, { name, device: T.devices[d] })
-  const src = (d: string) => `/images/samples/${trade}-${d}.jpg`
+  // Built-in screenshots, or Sanity ones resized for their frame (tablet and phone fall back to the laptop shot)
+  const src = (d: "desktop" | "tablet" | "phone") => sizedImage(shots[d] ?? shots.desktop, d === "desktop" ? 1200 : d === "tablet" ? 600 : 780)
   // Laptop, then tablet, then phone rise into place the first time the showcase scrolls into view
   const reduce = useReducedMotion()
   const enter = (delay: number) => reduce ? {} : {

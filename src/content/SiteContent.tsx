@@ -1,19 +1,23 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react"
 import type { Localized } from "@/i18n"
 import { fallbackContent } from "./fallback"
-import type { CareKey, PackageKey, SiteContent } from "./types"
+import type { CareKey, PackageKey, SampleSite, SiteContent } from "./types"
+import { isTradeKey } from "@/components/templates/trades"
 
 type Raw = {
   settings?: Partial<SiteContent["settings"]> | null
-  packages?: { key?: PackageKey; setupPrice?: string; recommended?: boolean }[]
-  carePlans?: { key?: CareKey; monthlyPrice?: string; mostChosen?: boolean }[]
+  packages?: { key?: PackageKey; setupPrice?: string; recommended?: boolean; name?: Localized; description?: Localized; features?: Localized[] | null; readyIn?: Localized }[]
+  carePlans?: { key?: CareKey; monthlyPrice?: string; mostChosen?: boolean; name?: Localized; features?: Localized[] | null }[]
   extras?: { order?: number; price?: string }[]
   about?: { story?: Localized } | null
-  team?: { name?: string; role?: Localized; photo?: string | null }[]
+  team?: { name?: string; role?: Localized; photo?: string | null; bio?: Localized; focus?: { x?: number; y?: number } | null }[]
+  samples?: { trade?: string; businessName?: string; liveUrl?: string; title?: Localized; description?: Localized; features?: Localized[] | null; desktop?: string | null; tablet?: string | null; phone?: string | null }[]
   faqs?: { question?: Localized; answer?: Localized }[]
 }
 
 const has = (v: unknown) => v !== undefined && v !== null && v !== ""
+/** A list of localized lines, keeping only lines with English text (empty list = built-in text). */
+const lines = (v?: Localized[] | null) => (v ?? []).filter((x) => x?.en?.trim())
 
 /** Sanity values win where they are filled in; everything else keeps the fallback. */
 function mergeContent(raw: Raw): SiteContent {
@@ -25,18 +29,45 @@ function mergeContent(raw: Raw): SiteContent {
   }
   const packages = { ...base.packages }
   for (const p of raw.packages ?? []) {
-    if (p.key && p.key in packages) packages[p.key] = { setupPrice: p.setupPrice ?? null, recommended: Boolean(p.recommended) }
+    if (p.key && p.key in packages) packages[p.key] = {
+      setupPrice: p.setupPrice ?? null,
+      recommended: Boolean(p.recommended),
+      name: p.name ?? null,
+      desc: p.description ?? null,
+      items: lines(p.features),
+      time: p.readyIn ?? null,
+    }
   }
   const carePlans = { ...base.carePlans }
   for (const c of raw.carePlans ?? []) {
-    if (c.key && c.key in carePlans) carePlans[c.key] = { monthlyPrice: c.monthlyPrice ?? null, mostChosen: Boolean(c.mostChosen) }
+    if (c.key && c.key in carePlans) carePlans[c.key] = {
+      monthlyPrice: c.monthlyPrice ?? null,
+      mostChosen: Boolean(c.mostChosen),
+      name: c.name ?? null,
+      items: lines(c.features),
+    }
   }
   const extras = [...base.extras]
   for (const e of raw.extras ?? []) {
     const i = (e.order ?? 0) - 1
     if (i >= 0 && i < extras.length && has(e.price)) extras[i] = e.price ?? null
   }
-  const team = (raw.team ?? []).filter((m) => m.name).map((m) => ({ name: m.name as string, role: m.role ?? null, photo: m.photo ?? null }))
+  const team = (raw.team ?? []).filter((m) => m.name).map((m) => ({ name: m.name as string, role: m.role ?? null, photo: m.photo ?? null, bio: m.bio ?? null, focus: typeof m.focus?.x === "number" && typeof m.focus?.y === "number" ? { x: m.focus.x, y: m.focus.y } : null }))
+  // A Sanity sample replaces the built-in one for its trade field by field: anything left empty keeps the built-in value
+  const samples = { ...base.samples }
+  for (const r of raw.samples ?? []) {
+    if (!isTradeKey(r.trade ?? null)) continue
+    const key = r.trade as keyof typeof samples
+    const b: SampleSite = base.samples[key] ?? { name: null, url: null, title: null, text: null, features: [], shots: { desktop: null, tablet: null, phone: null } }
+    samples[key] = {
+      name: r.businessName || b.name,
+      url: r.liveUrl || b.url,
+      title: r.title?.en ? r.title : b.title,
+      text: r.description?.en ? r.description : b.text,
+      features: lines(r.features).length ? lines(r.features) : b.features,
+      shots: { desktop: r.desktop || b.shots.desktop, tablet: r.tablet || b.shots.tablet, phone: r.phone || b.shots.phone },
+    }
+  }
   const faqs = (raw.faqs ?? []).filter((f) => f.question?.en).map((f) => ({ question: f.question ?? null, answer: f.answer ?? null }))
   return {
     settings,
@@ -45,6 +76,7 @@ function mergeContent(raw: Raw): SiteContent {
     extras,
     story: raw.about?.story ?? base.story,
     team: team.length ? team : base.team,
+    samples,
     faqs: faqs.length ? faqs : base.faqs,
   }
 }

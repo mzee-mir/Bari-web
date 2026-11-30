@@ -1,5 +1,5 @@
 import { Link } from "react-router"
-import { fmt, useI18n } from "@/i18n"
+import { fmt, own, ownList, useI18n } from "@/i18n"
 import { useSiteContent } from "@/content/SiteContent"
 import type { PackageKey } from "@/content/types"
 import { Button } from "@/components/ui/button"
@@ -9,10 +9,17 @@ import { cn } from "@/lib/utils"
 export const PACKAGE_KEYS: PackageKey[] = ["starter", "business", "premium"]
 
 export function PackageCard({ k, short = false }: { k: PackageKey; short?: boolean }) {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
   const { packages } = useSiteContent()
-  const p = t.packages.list[k]
   const data = packages[k]
+  // Card text from Sanity where the owner filled it in, otherwise the built-in text
+  const builtIn = t.packages.list[k]
+  const p = {
+    name: own(data.name, lang, builtIn.name),
+    desc: own(data.desc, lang, builtIn.desc),
+    items: ownList(data.items, lang, builtIn.items),
+    time: own(data.time, lang, builtIn.time),
+  }
   return (
     <div className={cn("lift relative grid h-full min-w-0 content-start gap-2.5 rounded-[var(--radius)] border bg-card p-6", data.recommended && "glow border-2 border-resin")}>
       {data.recommended ? (

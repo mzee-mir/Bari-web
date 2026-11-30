@@ -25,6 +25,14 @@ const localizedText = defineType({
 const price = (name: string, title: string, description: string) =>
   defineField({ name, title, type: "string", description })
 
+// Card text fields. Any field left empty shows the text built into the site instead, so a card is never blank.
+const KEEP = "Leave empty to keep the text built into the site."
+const cardName = defineField({ name: "name", title: "Name on the card", type: "localizedString", description: KEEP })
+const features = (description = KEEP) =>
+  defineField({ name: "features", title: "Feature list (ticks)", type: "array", of: [{ type: "localizedString" }], description })
+const screenshot = (name: string, title: string, size: string) =>
+  defineField({ name, title, type: "image", description: `${size}. Show the top of the page; the site crops from the top.` })
+
 const siteSettings = defineType({
   name: "siteSettings",
   title: "Site settings",
@@ -66,6 +74,10 @@ const websitePackage = defineType({
     }),
     price("setupPrice", "Setup fee", "As shown on the site, e.g. $250"),
     defineField({ name: "recommended", title: "Show the “Recommended” tag", type: "boolean", initialValue: false }),
+    cardName,
+    defineField({ name: "description", title: "Short description", type: "localizedString", description: KEEP }),
+    features(),
+    defineField({ name: "readyIn", title: "Ready in", type: "localizedString", description: `e.g. 1–3 days. ${KEEP}` }),
   ],
   preview: { select: { title: "key", subtitle: "setupPrice" } },
 })
@@ -84,6 +96,8 @@ const carePlan = defineType({
     }),
     price("monthlyPrice", "Monthly price", "As shown on the site, e.g. $15"),
     defineField({ name: "mostChosen", title: "Show the “Most chosen” tag", type: "boolean", initialValue: false }),
+    cardName,
+    features(`Write {changes} where the number of small changes a month should appear (set in Site settings). ${KEEP}`),
   ],
   preview: { select: { title: "key", subtitle: "monthlyPrice" } },
 })
@@ -121,10 +135,54 @@ const teamMember = defineType({
   fields: [
     defineField({ name: "name", type: "string", validation: (r) => r.required() }),
     defineField({ name: "role", type: "localizedString" }),
-    defineField({ name: "photo", type: "image", options: { hotspot: true } }),
-    defineField({ name: "order", type: "number" }),
+    defineField({ name: "photo", type: "image", options: { hotspot: true }, description: "Square works best. Drag the circle to keep the face in view." }),
+    defineField({ name: "bio", title: "Short introduction (optional)", type: "localizedText", description: "One or two sentences shown under the role." }),
+    defineField({ name: "order", type: "number", description: "Lower numbers show first." }),
   ],
   preview: { select: { title: "name", subtitle: "role.en", media: "photo" } },
+})
+
+const sampleSite = defineType({
+  name: "sampleSite",
+  title: "Template sample",
+  type: "document",
+  description: "One trade tab on the Templates page: the live sample site and its laptop, tablet and phone screenshots.",
+  fields: [
+    defineField({
+      name: "trade",
+      title: "Trade tab",
+      type: "string",
+      options: {
+        list: [
+          { title: "Trading", value: "trading" },
+          { title: "Hotel", value: "hotel" },
+          { title: "Shop", value: "shop" },
+          { title: "Clinic", value: "clinic" },
+          { title: "School", value: "school" },
+        ],
+        layout: "radio",
+      },
+      validation: (r) => r.required(),
+    }),
+    defineField({ name: "businessName", title: "Sample business name", type: "string", description: "e.g. Mire Plaza. Shown as “Sample site · Mire Plaza”." }),
+    defineField({
+      name: "liveUrl",
+      title: "Live sample link",
+      type: "url",
+      description: "Opens in a new tab from “Visit the live sample”. Leave empty (and no screenshots) to show “Sample site coming soon”.",
+      validation: (r) => r.uri({ scheme: ["https"] }),
+    }),
+    defineField({ name: "title", title: "Heading", type: "localizedString", description: `e.g. Hotel. ${KEEP}` }),
+    defineField({ name: "description", title: "Who it is for", type: "localizedString", description: KEEP }),
+    features(),
+    screenshot("desktop", "Laptop screenshot", "1440 × 900 or larger, landscape"),
+    screenshot("tablet", "Tablet screenshot", "About 820 × 1180, portrait"),
+    screenshot("phone", "Phone screenshot", "About 390 × 844, portrait"),
+  ],
+  preview: {
+    select: { trade: "trade", name: "businessName", media: "desktop" },
+    prepare: ({ trade, name, media }) => ({ title: trade ? trade[0].toUpperCase() + trade.slice(1) : "Template sample", subtitle: name, media }),
+  },
 })
 
 const faq = defineType({
@@ -139,5 +197,5 @@ const faq = defineType({
   preview: { select: { title: "question.en" } },
 })
 
-export const schemaTypes = [localizedString, localizedText, siteSettings, websitePackage, carePlan, extra, aboutPage, teamMember, faq]
+export const schemaTypes = [localizedString, localizedText, siteSettings, websitePackage, carePlan, extra, aboutPage, teamMember, sampleSite, faq]
 export const singletonTypes = new Set(["siteSettings", "aboutPage"])

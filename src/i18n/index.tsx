@@ -70,3 +70,14 @@ export function pick(value: Localized, lang: Lang): string {
   const v = value[lang]
   return v && v.trim() !== "" ? v : value.en ?? ""
 }
+
+/** Text the owner wrote in Sanity, in the visitor's language (English if not translated), or the built-in text. */
+export function own(value: Localized, lang: Lang, builtIn: string): string {
+  return pick(value, lang) || builtIn
+}
+
+/** A list the owner wrote in Sanity (one line per item), or the built-in list when Sanity has none. */
+export function ownList(values: Localized[] | undefined, lang: Lang, builtIn: string[]): string[] {
+  const mine = (values ?? []).map((v) => pick(v, lang)).filter(Boolean)
+  return mine.length ? mine : builtIn
+}

@@ -1,4 +1,9 @@
-import type { SiteContent } from "./types"
+import type { SampleSite, SiteContent } from "./types"
+
+function sample(url: string, key: string): SampleSite {
+  const shot = (d: string) => `/images/samples/${key}-${d}.jpg`
+  return { name: null, url, title: null, text: null, features: [], shots: { desktop: shot("desktop"), tablet: shot("tablet"), phone: shot("phone") } }
+}
 
 // Used until Sanity is connected, and for anything Sanity leaves empty.
 // Empty values (null / "") show as gold [PLACEHOLDER] boxes on the site.
@@ -13,18 +18,24 @@ export const fallbackContent: SiteContent = {
     socials: [],
   },
   packages: {
-    starter: { setupPrice: null, recommended: false },
-    business: { setupPrice: null, recommended: true },
-    premium: { setupPrice: null, recommended: false },
+    starter: { setupPrice: null, recommended: false, name: null, desc: null, items: [], time: null },
+    business: { setupPrice: null, recommended: true, name: null, desc: null, items: [], time: null },
+    premium: { setupPrice: null, recommended: false, name: null, desc: null, items: [], time: null },
   },
   carePlans: {
-    basic: { monthlyPrice: null, mostChosen: false },
-    standard: { monthlyPrice: null, mostChosen: true },
-    premium: { monthlyPrice: null, mostChosen: false },
+    basic: { monthlyPrice: null, mostChosen: false, name: null, items: [] },
+    standard: { monthlyPrice: null, mostChosen: true, name: null, items: [] },
+    premium: { monthlyPrice: null, mostChosen: false, name: null, items: [] },
   },
   extras: [null, null, null, null],
   story: null,
   team: [],
+  // Sample sites built by Bari Web, with screenshots in public/images/samples. Sanity "Template samples" override these.
+  samples: {
+    trading: sample("https://trade-group.vercel.app/", "trading"),
+    hotel: sample("https://hotel-site-template-five.vercel.app/", "hotel"),
+    shop: sample("https://carwo-site.vercel.app/", "shop"),
+  },
   faqs: [
     {
       question: { en: "I already have Facebook. Why do I need a website?" },
