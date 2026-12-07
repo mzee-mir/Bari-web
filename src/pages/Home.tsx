@@ -71,8 +71,8 @@ export default function HomePage() {
   return (
     <>
       <SEO
-        title={t.meta.title}
-        description={t.meta.description}
+        title={t.meta.t.title}
+        description={t.meta.t.description}
         path="/"
       />
       <Hero />
