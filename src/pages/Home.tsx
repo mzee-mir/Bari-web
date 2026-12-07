@@ -7,6 +7,7 @@ import { Band, Ph, Reveal, SectionHead, Ticks } from "@/components/shared/bits"
 import { PACKAGE_KEYS, PackageCard } from "@/components/shared/PackageCard"
 import { CtaBand } from "@/components/shared/CtaBand"
 import { Button } from "@/components/ui/button"
+import SEO from "@/components/SEO"
 
 function LocalAdvantage() {
   const { t } = useI18n()
@@ -69,6 +70,11 @@ export default function HomePage() {
   const { t } = useI18n()
   return (
     <>
+      <SEO
+        title={t.meta.title}
+        description={t.meta.description}
+        path="/"
+      />
       <Hero />
       <Bento />
       <Trades />

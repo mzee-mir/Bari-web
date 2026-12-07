@@ -3,23 +3,115 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Bari Web: websites for businesses in the Bari region</title>
-    <meta name="description" content="Fast, mobile-first websites in Somali and English for businesses in Bosaso, Qardho and nearby cities." />
+
+    <!-- Primary SEO -->
+    <title>Bari Web | Web Design & Development in Somalia</title>
+
+    <meta
+      name="description"
+      content="Bari Web creates fast, modern, mobile-friendly websites in Somali and English for businesses in Bosaso, Qardho and nearby areas."
+    />
+
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href="https://www.bariweb.site/" />
+
+    <!-- Brand -->
+    <meta name="author" content="Bari Web" />
+    <meta name="theme-color" content="#0B1D28" />
+
+    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bari Web" />
+    <meta property="og:title" content="Bari Web | Web Design & Development in Somalia" />
+    <meta
+      property="og:description"
+      content="Modern, fast and mobile-friendly websites in Somali and English for businesses in Bosaso, Qardho and nearby areas."
+    />
+    <meta property="og:url" content="https://www.bariweb.site/" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Bari Web | Web Design & Development in Somalia" />
+    <meta
+      name="twitter:description"
+      content="Modern websites for businesses in Bosaso, Qardho and nearby areas. Built by Bari Web."
+    />
+
+    <!-- Structured Data: Organization and Website -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.bariweb.site/#organization",
+          "name": "Bari Web",
+          "url": "https://www.bariweb.site/",
+          "description": "Bari Web creates modern, fast and mobile-friendly websites in Somali and English for businesses in Bosaso, Qardho and nearby areas.",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Bosaso"
+            },
+            {
+              "@type": "City",
+              "name": "Qardho"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.bariweb.site/#website",
+          "url": "https://www.bariweb.site/",
+          "name": "Bari Web",
+          "publisher": {
+            "@id": "https://www.bariweb.site/#organization"
+          },
+          "inLanguage": ["en", "so"]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Font optimization -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+
+    <!-- Theme and language initialization -->
     <script>
-      // Follow the system light/dark setting before first paint, and keep following it.
       (function () {
         var mq = window.matchMedia("(prefers-color-scheme: dark)");
-        var apply = function () { document.documentElement.classList.toggle("dark", mq.matches); };
+
+        var apply = function () {
+          document.documentElement.classList.toggle("dark", mq.matches);
+        };
+
         apply();
-        if (mq.addEventListener) mq.addEventListener("change", apply);
-        try { var l = localStorage.getItem("bari-lang"); if (l === "so" || l === "en") document.documentElement.lang = l; } catch (e) {}
+
+        if (mq.addEventListener) {
+          mq.addEventListener("change", apply);
+        }
+
+        try {
+          var l = localStorage.getItem("bari-lang");
+
+          if (l === "so" || l === "en") {
+            document.documentElement.lang = l;
+          }
+        } catch (e) {}
       })();
     </script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

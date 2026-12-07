@@ -51,7 +51,6 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   }, [])
   useEffect(() => {
     document.documentElement.lang = lang
-    document.title = DICTS[lang].meta.title
   }, [lang])
   const value = useMemo<Ctx>(() => ({ lang, setLang, t: DICTS[lang], dict: (l) => DICTS[l] }), [lang, setLang])
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>

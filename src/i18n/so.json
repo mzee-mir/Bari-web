@@ -1,7 +1,29 @@
 {
   "meta": {
-    "title": "Bari Web: websites for businesses in the Bari region",
-    "description": "Fast, mobile-first websites in Somali and English for businesses in Bosaso, Qardho and nearby cities."
+    "t": {
+      "title": "Website-yo loogu talagalay ganacsiyada gobolka Bari",
+      "description": "Website-yo loo sahlay isticmaalka taleefannada, kuna qoran Af-Soomaali iyo Ingiriis, kuwaas oo loogu talagalay dukaamada, hoteellada, rugaha caafimaadka, iskuullada iyo ganacsatada."
+    },
+    "p": {
+      "title": "Adeegyada Website-yada | Bari Web",
+      "description": "eeg Adeegyada Website-ka ee Bari Web una hel xal kuhaboon ganacsigaaga ."
+    },
+    "T": {
+      "title": "Naqshadaha Website-ka | Bari Web",
+      "description": "Hore u eeg naqshadaha website-ka ee Bari Web oo sicasriyesan oo loogu dhiyaariyay xarumaha gacansiga iyo hayadaha."
+    },
+    "h": {
+      "title": "Sida ay u shaqeyso | Bari Web",
+      "description": "lasoco sida Bari Web ay ugu dhisto website-yada macaamiisheda, ka dibka wadakulan kooda kowaad."
+    },
+    "A": {
+      "title": "Nagu Saabsan | Bari Web",
+      "description": "Kabaro Bari Web waxa ay tahay, waa shirkad dhista kamuujisa ganacsatada dhanka caalmka internet-ka ee laga aasaasay Puntland, Somalia."
+    },
+    "c": {
+      "title": "Nagala Xiriir | Bari Web",
+      "description": "Nagala xiriir Bari Web si aad ugu dhaqaaqdo dhisida, hormarinta ganacsigaaga ama si aad u bilaawdo project-kaaga website-ka."
+    }
   },
   "nav": {
     "home": "guriga",

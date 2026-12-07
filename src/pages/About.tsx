@@ -2,6 +2,7 @@ import { pick, useI18n } from "@/i18n"
 import { useSiteContent } from "@/content/SiteContent"
 import { Band, Ph, SectionHead } from "@/components/shared/bits"
 import { AboutHero, RisingGrid, ScrollTicks, SlideInPair } from "@/components/about/ScrollMotion"
+import SEO from "@/components/SEO"
 
 export default function AboutPage() {
   const { t, lang } = useI18n()
@@ -11,6 +12,12 @@ export default function AboutPage() {
   const people = team.length ? team : [null, null, null]
   return (
     <>
+      <SEO
+        title={t.meta.A.title}
+        description={t.meta.A.description}
+        path="/about"
+      />
+
       <AboutHero />
 
       <Band className="overflow-x-clip">

@@ -7,6 +7,7 @@ import { MixAndMatch } from "@/components/templates/MixAndMatch"
 import { TradeShowcase } from "@/components/templates/TradeShowcase"
 import { TemplatesHero } from "@/components/templates/TemplatesHero"
 import { isTradeKey, TRADE_KEYS, type TradeKey } from "@/components/templates/trades"
+import SEO from "@/components/SEO"
 
 export default function TemplatesPage() {
   const { t } = useI18n()
@@ -31,6 +32,11 @@ export default function TemplatesPage() {
 
   return (
     <>
+      <SEO
+        title={t.meta.T.title}
+        description={t.meta.T.description}
+        path="/templates"
+      />
       <TemplatesHero />
 
       <Band id="trades" className="scroll-mt-16">

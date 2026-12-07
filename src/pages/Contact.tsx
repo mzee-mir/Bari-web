@@ -13,6 +13,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { CONTACT_TYPE_INDEX, isTradeKey } from "@/components/templates/trades"
+import SEO from "@/components/SEO"
 
 type Status = "idle" | "invalid" | "sent" | "no-number"
 
@@ -68,6 +69,11 @@ export default function ContactPage() {
 
   return (
     <>
+      <SEO
+        title={t.meta.c.title}
+        description={t.meta.c.description}
+        path="/contact"
+      />
       <Band tone="harbour">
         <div className="wrap grid items-start gap-8 min-[881px]:grid-cols-2 min-[881px]:gap-12">
           <div className="grid gap-[18px]">

@@ -2,6 +2,7 @@ import { useI18n } from "@/i18n"
 import { Band, Chips, Reveal, SectionHead } from "@/components/shared/bits"
 import { DataTable } from "@/components/shared/DataTable"
 import { cn } from "@/lib/utils"
+import SEO from "@/components/SEO"
 
 function Switch({ on }: { on: boolean }) {
   return (
@@ -46,6 +47,11 @@ export default function HowItWorksPage() {
   const H = t.how
   return (
     <>
+      <SEO
+        title={t.meta.h.title}
+        description={t.meta.h.description}
+        path="/how-it-works"
+      />
       <Band tone="harbour">
         <div className="wrap grid items-start gap-8 min-[881px]:grid-cols-2 min-[881px]:gap-12">
           <SectionHead as="h1" className="mb-0" {...H.hero} />

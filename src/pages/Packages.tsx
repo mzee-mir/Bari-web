@@ -6,6 +6,7 @@ import { Band, OrPh, Ph, SectionHead, Stagger, StaggerItem, Ticks } from "@/comp
 import { PACKAGE_KEYS, PackageCard } from "@/components/shared/PackageCard"
 import { DataTable } from "@/components/shared/DataTable"
 import { cn } from "@/lib/utils"
+import SEO from "@/components/SEO"
 
 const CARE: CareKey[] = ["basic", "standard", "premium"]
 
@@ -18,6 +19,11 @@ export default function PackagesPage() {
 
   return (
     <>
+      <SEO
+        title={t.meta.p.title}
+        description={t.meta.p.description}
+        path="/packages"
+      />
       <PackagesHero />
 
       <Band>

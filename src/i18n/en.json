@@ -1,7 +1,29 @@
 {
   "meta": {
-    "title": "Bari Web: websites for businesses in the Bari region",
-    "description": "Fast, mobile-first websites in Somali and English for businesses in Bosaso, Qardho and nearby cities."
+    "t": {
+      "title": "Bari Web | Web Design & Development in Somalia",
+      "description": "Bari Web creates fast, modern, mobile-friendly websites in Somali and English for businesses in Puntland and nearby areas."
+    },
+    "p": {
+      "title": "Website Design Packages | Bari Web",
+      "description": "Explore Bari Web website design packages and find the right solution for your business."
+    },
+    "T": {
+      "title": "Website Templates | Bari Web",
+      "description": "Explore modern website templates designed for businesses and organizations."
+    },
+    "h": {
+      "title": "How it Works | Bari Web",
+      "description": "Learn how Bari Web builds websites for businesses in Puntland, from first meeting to live site."
+    },
+    "A": {
+      "title": "About Us | Bari Web",
+      "description": "Learn about Bari Web, a web design and development studio in Puntland, Somalia."
+    },
+    "c": {
+      "title": "Contact Us | Bari Web",
+      "description": "Get in touch with Bari Web for inquiries, support, or to start your website project."
+    }
   },
   "nav": {
     "home": "Home",
